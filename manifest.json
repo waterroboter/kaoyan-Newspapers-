@@ -1,0 +1,15 @@
+{
+  "name": "28考研英语一同源报刊",
+  "short_name": "28考研报刊",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0d2330",
+  "theme_color": "#0d2330",
+  "icons": [
+    {
+      "src": "./apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
