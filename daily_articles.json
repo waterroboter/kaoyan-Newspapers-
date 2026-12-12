@@ -1,5 +1,176 @@
 [
   {
+    "id": "daily-2026-12-13",
+    "day": "距28考研 370天",
+    "category": "商业",
+    "source": "Time 时代周刊 · 英语一",
+    "sourceUrl": "https://time.com/article/2026/12/12/red-sea-rising-the-houthi-challenge-to-saudi-arabia-the-gulf-and-global-shipping/",
+    "title": "Red Sea Rising: The Houthi Challenge to Saudi Arabia, the Gulf, and Global Shipping",
+    "subtitle": "红海局势升级：胡塞武装对沙特阿拉伯、海湾地区和全球航运的挑战",
+    "cover": "",
+    "wordCount": 520,
+    "readMin": 3,
+    "difficulty": 3,
+    "syllabusCount": 0,
+    "featured": true,
+    "isAutoSynced": true,
+    "syncedDate": "2026-12-13",
+    "paragraphs": [
+      {
+        "id": "p1",
+        "text": "Yemen’s Houthi rebels have relentlessly targeted some of the most visible symbols of Saudi Arabia’s economic might. On Wednesday, a Houthi strike on Kingdom Tower , one of the tallest buildings in the Saudi capital of Riyadh, injured at least 13 people.",
+        "translation": "也门的胡塞武装分子一直在不懈地袭击沙特阿拉伯经济实力的几个最显眼的象征。周三，胡塞武装对沙特首都利雅得最高建筑之一的王国大厦发动袭击，造成至少13人受伤。",
+        "phrases": [],
+        "longSentences": []
+      },
+      {
+        "id": "p2",
+        "text": "Two weeks earlier, on Nov. 25, the Houthis hit Ras Tanura , the largest oil refinery in the kingdom, and satellite imagery showed dense smoke rising for miles around the facility. The day before the refinery attack, the Houthis had struck a tower housing the offices of Saudi Arabia’s $900 billion sovereign wealth fund. Houthi drones and missiles have already killed civilians , disrupted aviation , and imposed significant economic costs on the kingdom.",
+        "translation": "两周前的11月25日，胡塞武装袭击了沙特王国最大的炼油厂拉斯塔努拉，卫星图像显示，该厂周围数英里范围内浓烟滚滚。在炼油厂遇袭的前一天，胡塞武装袭击了一座大楼，里面设有沙特阿拉伯9000亿美元主权财富基金的办公室。胡塞武装的无人机和导弹已经造成平民伤亡，扰乱了航空运输，并给沙特王国造成了巨大的经济损失。",
+        "phrases": [],
+        "longSentences": []
+      },
+      {
+        "id": "p3",
+        "text": "For more than a decade, the Houthis, a movement also known as Ansar Allah and supported by Iran, have been at war with Yemen’s internationally recognized government, which is backed by Saudi Arabia. They seized Sanaa , the capital, in September 2014 and now control much of northern and western Yemen. About 60% of the country’s 43 million people live under their rule now. The Yemeni government holds territory in the middle, south and east, including the port city of Aden, its current capital. Several rival armed groups also wield power across southern Yemen.",
+        "translation": "十多年来，胡塞运动（又称安萨尔·真主运动，得到伊朗的支持）一直在与得到沙特阿拉伯支持的、国际公认的也门政府交战。2014年9月，他们占领了首都萨那，目前控制着也门北部和西部的大部分地区。该国4300万人口中约有60%目前生活在他们的统治之下。也门政府控制着中部、南部和东部的领土，包括港口城市亚丁及其",
+        "phrases": [],
+        "longSentences": [
+          {
+            "snippet": "For more than a decade, the Houthis, a movement also known as Ansar Allah and supported by Iran, have been at war with Yemen’s internationally recognized government, which is backed by Saudi Arabia.",
+            "backbone": "英语一长难句拆解提示：先定位主句谓语动词，再剥离由 which 引导的从句与插入成分。",
+            "structure": [
+              {
+                "label": "英语一长难句自动识别（34词）",
+                "text": "For more than a decade, the Houthis, a movement also known as Ansar Allah and supported by Iran, have been at war with Yemen’s internationally recognized government, which is backed by Saudi Arabia.",
+                "desc": "检测到复合从句连接词「which」，结构贴近考研英语一阅读与翻译真题。"
+              }
+            ],
+            "grammarTip": "考研英语一高频长难句策略：先抓主干（主+谓+宾），再将 which 从句拆分顺译。",
+            "polishedTrans": "十多年来，胡塞武装（又称安萨尔·安拉运动，得到伊朗的支持）一直在与也门得到国际承认的政府（得到沙特阿拉伯的支持）交战。"
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "text": "In the spring of 2022, the warring parties in Yemen agreed to a truce , which largely held till the United States and Israel launched their war against Iran in February. The path to de-escalation in Yemen had already come under strain in January 2025, after President Donald Trump designated the Houthis as a “ Foreign Terrorist Organization ,” citing their attacks on U.S. naval vessels and commercial ships in the Red Sea.",
+        "translation": "2022年春季，也门交战各方同意停火，该停火协议基本维持到2024年2月美国和以色列对伊朗发动战争为止。2025年1月，在唐纳德·特朗普总统以胡塞武装袭击红海的美国海军舰艇和商船为由将其列为“外国恐怖组织”后，也门局势缓和的道路就已经受到阻碍。",
+        "phrases": [],
+        "longSentences": [
+          {
+            "snippet": "In the spring of 2022, the warring parties in Yemen agreed to a truce , which largely held till the United States and Israel launched their war against Iran in February.",
+            "backbone": "英语一长难句拆解提示：先定位主句谓语动词，再剥离由 which 引导的从句与插入成分。",
+            "structure": [
+              {
+                "label": "英语一长难句自动识别（29词）",
+                "text": "In the spring of 2022, the warring parties in Yemen agreed to a truce , which largely held till the United States and Israel launched their war against Iran in February.",
+                "desc": "检测到复合从句连接词「which」，结构贴近考研英语一阅读与翻译真题。"
+              }
+            ],
+            "grammarTip": "考研英语一高频长难句策略：先抓主干（主+谓+宾），再将 which 从句拆分顺译。",
+            "polishedTrans": "2022年春季，也门的交战各方同意停火，这一停火状态基本维持到美国和以色列在2月份对伊朗发动战争为止。"
+          }
+        ]
+      },
+      {
+        "id": "p5",
+        "text": "Yet the Houthis have emerged as a powerful military force since their war with the government of Yemen and Saudi Arabia reignited in July. The militia has taken control of the Red Sea coast overlooking the Bab al-Mandab strait that connects it to the Gulf of Aden, targeted Saudi-linked vessels, and demonstrated their ability to turn the strait into a chokepoint for global shipping.",
+        "translation": "然而，自7月与也门政府和沙特阿拉伯的战争重新爆发以来，胡塞武装已成为一支强大的军事力量。该武装组织已控制了俯瞰曼德海峡的红海沿岸，该海峡将红海与亚丁湾相连。他们袭击了与沙特有关的船只，并展示了将该海峡变为全球航运咽喉的能力。",
+        "phrases": [],
+        "longSentences": [
+          {
+            "snippet": "The militia has taken control of the Red Sea coast overlooking the Bab al-Mandab strait that connects it to the Gulf of Aden, targeted Saudi-linked vessels, and demonstrated their ability to turn the strait into a chokepoint for global shipping.",
+            "backbone": "英语一长难句拆解提示：先定位主句谓语动词，再剥离由 that 引导的从句与插入成分。",
+            "structure": [
+              {
+                "label": "英语一长难句自动识别（42词）",
+                "text": "The militia has taken control of the Red Sea coast overlooking the Bab al-Mandab strait that connects it to the Gulf of Aden, targeted Saudi-linked vessels, and demonstrated their ability to turn the strait into a chokepoint for global shipping.",
+                "desc": "检测到复合从句连接词「that」，结构贴近考研英语一阅读与翻译真题。"
+              }
+            ],
+            "grammarTip": "考研英语一高频长难句策略：先抓主干（主+谓+宾），再将 that 从句拆分顺译。",
+            "polishedTrans": "该武装组织已控制了俯瞰曼德海峡的红海沿岸，该海峡将红海与亚丁湾相连。该武装组织袭击了与沙特有关的船只，并展示了其将该海峡变为全球航运咽喉的能力。"
+          }
+        ]
+      },
+      {
+        "id": "p6",
+        "text": "Armed with inexpensive missiles and drones , the Houthis have used their geographical proximity and their control of stretches of the Red Sea coast to threaten the security and economic stability of Saudi Arabia, their wealthier and better-armed neighbor to the north.",
+        "translation": "胡塞武装拥有廉价的导弹和无人机，利用其地理位置邻近和对红海沿岸地带的控制，威胁着其北方更富裕、武装更精良的邻国沙特阿拉伯的安全和经济稳定。",
+        "phrases": [],
+        "longSentences": []
+      },
+      {
+        "id": "p7",
+        "text": "Weaker forces have a long history of embracing asymmetric warfare to wear down stronger opponents. The Afghan mujahideen did so against the Soviet Union, as did Chechen separatists against Russia and the Taliban in Afghanistan and insurgents in Iraq against the United States. More recently, Ukraine has used similar tactics against Russia. The Houthis’ war of attrition has exacted a high psychological, political, and financial cost from Saudi Arabia.",
+        "translation": "弱势力量长期以来一直采用不对称战术来削弱更强大的对手。阿富汗圣战者曾对苏联采取这种做法，车臣分离主义者曾对俄罗斯采取这种做法，阿富汗塔利班和伊拉克叛乱分子曾对美国采取这种做法。最近，乌克兰对俄罗斯也采用了类似的战术。胡塞武装的消耗战给沙特阿拉伯造成了巨大的心理、政治和经济代价。",
+        "phrases": [],
+        "longSentences": []
+      },
+      {
+        "id": "p8",
+        "text": "In March 2015, a military coalition led by Saudi Arabia that included the United Arab Emirates and was backed by the U.S. launched a campaign to drive the Houthis from Sanaa and restore Yemen’s internationally recognized government to power. The campaign was ill-conceived and poorly executed : airstrikes by the coalition forces destroyed civilian infrastructure, and its blockade restricted food imports and helped create a grave humanitarian crisis .",
+        "translation": "2015年3月，由沙特阿拉伯领导、包括阿拉伯联合酋长国在内并得到美国支持的军事联盟发起了一场行动，旨在将胡塞武装赶出萨那，并使也门国际公认的政府重新掌权。这场军事行动构思不周，执行不力：联军的空袭摧毁了民用基础设施，其封锁限制了粮食进口，并助长了严重的人道主义危机。",
+        "phrases": [],
+        "longSentences": []
+      }
+    ],
+    "questions": [
+      {
+        "id": "aq1",
+        "type": "英语一·主旨题",
+        "stem": "Based on the opening paragraph and headline, what is the central focus of this passage?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Red Sea Rising: The Houthi Challenge to Saudi Arabia, the Gulf, and Global Shipping"
+          },
+          {
+            "key": "B",
+            "text": "A purely fictional narrative unrelated to contemporary debate."
+          },
+          {
+            "key": "C",
+            "text": "A step-by-step repair guide for consumer hardware."
+          },
+          {
+            "key": "D",
+            "text": "A dismissal of analytical journalism in modern society."
+          }
+        ],
+        "answer": "A",
+        "evidencePara": "p1",
+        "explanation": "定位首段（P1）与标题：文章开篇即聚焦「Red Sea Rising: The Houthi Challenge to Saudi Arabia, the Gulf, and Global Shipping」（首句线索：Yemen’s Houthi rebels have relentlessly targeted some of the most visible symbols of Saudi...），故选 A。"
+      },
+      {
+        "id": "aq2",
+        "type": "英语一·结构推理题",
+        "stem": "How does the concluding paragraph (P8) function within the author's overall argument?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It abandons the opening topic to introduce unrelated trivia."
+          },
+          {
+            "key": "B",
+            "text": "It synthesizes the discussion and offers a concluding perspective."
+          },
+          {
+            "key": "C",
+            "text": "It repeats the title word-for-word without elaboration."
+          },
+          {
+            "key": "D",
+            "text": "It lists bibliographic references without commentary."
+          }
+        ],
+        "answer": "B",
+        "evidencePara": "p8",
+        "explanation": "定位末段（P8）：末段收束全文核心观点（In March 2015, a military coalition led by Saudi Arabia that included the United Arab Emir...），符合考研英语一外刊经典行文结构。"
+      }
+    ]
+  },
+  {
     "id": "daily-2026-12-12",
     "day": "距28考研 371天",
     "category": "商业",
