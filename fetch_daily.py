@@ -16,8 +16,11 @@ UA = "Mozilla/5.0 (compatible; KaoyanEng1Bot/1.0; +https://github.com/waterrobot
 
 FEEDS = [
     ("atlantic", "The Atlantic 大西洋月刊 · 英语一", "社会", "https://www.theatlantic.com/feed/all/"),
+    ("sixthtone", "Sixth Tone 第六声 · 中国深度", "社会", "https://www.sixthtone.com/rss"),
     ("time", "Time 时代周刊 · 英语一", "商业", "https://time.com/feed/"),
+    ("scmp_tech", "SCMP 南华早报 · 中国科技", "科技", "https://www.scmp.com/rss/36/feed"),
     ("guardian_opinion", "The Guardian 卫报·评论 · 英语一", "社会", "https://www.theguardian.com/uk/commentisfree/rss"),
+    ("scmp_china", "SCMP 南华早报 · 中国观察", "经济", "https://www.scmp.com/rss/4/feed"),
     ("guardian_science", "The Guardian 卫报·科学 · 英语一", "科技", "https://www.theguardian.com/science/rss"),
     ("guardian_biz", "The Guardian 卫报·商业 · 英语一", "经济", "https://www.theguardian.com/uk/business/rss"),
 ]
@@ -168,7 +171,8 @@ def main():
                 if not title or title.lower() in seen_titles:
                     continue
                 paras_raw, wc_total = strip_html_paragraphs(item.get("content") or item.get("description") or "")
-                if wc_total < 160 or not paras_raw:
+                min_wc = 85 if source_name.startswith(("Sixth Tone", "SCMP")) else 160
+                if wc_total < min_wc or not paras_raw:
                     continue
 
                 zh_title = translate_zh(title) or "28考研英语一同源外刊精读"

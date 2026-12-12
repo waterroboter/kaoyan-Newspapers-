@@ -2903,6 +2903,21 @@
         name: "The Guardian 卫报·科技",
         category: "科技",
         rss: "https://www.theguardian.com/uk/technology/rss"
+      },
+      sixthtone: {
+        name: "Sixth Tone 第六声·中国深度",
+        category: "社会",
+        rss: "https://www.sixthtone.com/rss"
+      },
+      scmp_tech: {
+        name: "SCMP 南华早报·中国科技",
+        category: "科技",
+        rss: "https://www.scmp.com/rss/36/feed"
+      },
+      scmp_china: {
+        name: "SCMP 南华早报·中国观察",
+        category: "经济",
+        rss: "https://www.scmp.com/rss/4/feed"
       }
     };
 
@@ -3035,7 +3050,7 @@
       state.autoSyncStatusText = "正在拉取考研英语一同源外刊...";
       render();
 
-      const allFeedKeys = ["atlantic", "time", "guardian_opinion", "guardian_science", "guardian_biz", "guardian_tech"];
+      const allFeedKeys = ["atlantic", "sixthtone", "time", "scmp_tech", "guardian_opinion", "scmp_china", "guardian_science", "guardian_biz"];
       // Rotate feed order by day so each day naturally brings varied English I sources
       const dayOffset = getDaysTo28Kaoyan() % allFeedKeys.length;
       const rotated = [...allFeedKeys.slice(dayOffset), ...allFeedKeys.slice(0, dayOffset)];
@@ -3070,7 +3085,8 @@
             if (!title || seenSet.has(key) || seenSet.has(titleKey)) return false;
             const testParas = extractCleanParagraphs(it.content || it.description || "");
             const testWords = (testParas.join(" ").match(/[A-Za-z]+/g) || []).length;
-            return testWords >= 160;
+            const minW = (feedKey === "sixthtone" || feedKey.startsWith("scmp_")) ? 80 : 160;
+            return testWords >= minW;
           });
           if (!candidate) continue;
 
@@ -3337,7 +3353,10 @@
                 <div class="text-xs font-semibold mb-2" style="color: var(--text-secondary);">考研英语一严格同源外刊频道</div>
                 <div class="space-y-1.5">
                   ${[
-                    { id: "all", label: "智能轮换（大西洋月刊 + 卫报评论/商科/科技 + 时代周刊）" },
+                    { id: "all", label: "智能轮换（英美英语一外刊 + 国内权威英文媒体）" },
+                    { id: "sixthtone", label: "Sixth Tone 第六声（国内权威·中国社会/青年/科技深度）" },
+                    { id: "scmp_tech", label: "SCMP 南华早报（国内·中国科技与产业前沿）" },
+                    { id: "scmp_china", label: "SCMP 南华早报（国内·中国经济与社会观察）" },
                     { id: "atlantic", label: "The Atlantic 大西洋月刊（英语一高频文化/社会长文）" },
                     { id: "guardian_opinion", label: "The Guardian 卫报 · 评论（英语一高频议论文）" },
                     { id: "time", label: "Time 时代周刊（英语一高频时政/商业/科技）" },
