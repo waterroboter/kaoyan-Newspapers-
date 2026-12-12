@@ -2601,7 +2601,7 @@
               <div class="mt-5 rounded-2xl overflow-hidden shadow-sm relative">
                 <img src="${article.cover}" alt="${escapeHtml(article.title)}" class="w-full h-auto max-h-[340px] object-cover" />
                 <button type="button" id="regen-cover-btn" class="absolute bottom-3 right-3 px-2.5 py-1 rounded-full text-[11px] font-medium text-white bg-black/50 hover:bg-black/70 backdrop-blur-sm transition inline-flex items-center gap-1" title="根据本文主题重新生成封面">
-                  <i data-lucide="sparkles" class="w-3 h-3"></i> 重绘封面
+                  <i data-lucide="sparkles" class="w-3 h-3"></i> 换封面图
                 </button>
               </div>
 
@@ -3035,7 +3035,7 @@
       state.autoSyncStatusText = "正在拉取考研英语一同源外刊...";
       render();
 
-      const allFeedKeys = ["atlantic", "guardian_opinion", "time", "guardian_biz", "guardian_science", "guardian_tech"];
+      const allFeedKeys = ["atlantic", "time", "guardian_opinion", "guardian_science", "guardian_biz", "guardian_tech"];
       // Rotate feed order by day so each day naturally brings varied English I sources
       const dayOffset = getDaysTo28Kaoyan() % allFeedKeys.length;
       const rotated = [...allFeedKeys.slice(dayOffset), ...allFeedKeys.slice(0, dayOffset)];
@@ -3067,8 +3067,10 @@
             const title = (it.title || "").trim();
             const key = normalizeArticleKey(title, it.link);
             const titleKey = normalizeArticleKey(title, "");
-            const rawLen = ((it.content || "") + (it.description || "")).length;
-            return title && !seenSet.has(key) && !seenSet.has(titleKey) && rawLen > 450;
+            if (!title || seenSet.has(key) || seenSet.has(titleKey)) return false;
+            const testParas = extractCleanParagraphs(it.content || it.description || "");
+            const testWords = (testParas.join(" ").match(/[A-Za-z]+/g) || []).length;
+            return testWords >= 160;
           });
           if (!candidate) continue;
 
@@ -3091,7 +3093,14 @@
             longSentences: autoDetectLongSentences(text)
           }));
 
-          const coverImg = generateArticleCoverDataUrl(title, category, allText.slice(0, 320), 0);
+          // Priority 1: Real press photo from the article; Priority 2: Wikimedia real topic photo; Priority 3: curated cover
+          let coverImg = extractOriginalPressPhoto(candidate);
+          if (!coverImg) {
+            coverImg = await fetchTopicPhotoFromWikimedia(title, category, state.autoArticles.length);
+          }
+          if (!coverImg) {
+            coverImg = fallbackCovers[state.autoArticles.length % fallbackCovers.length];
+          }
 
           fetchedArticle = {
             id: "auto-" + todayKey + "-" + Date.now(),
@@ -3383,6 +3392,78 @@
 
     // =========================================================================
     // 8C. ARTICLE-DRIVEN GENERATIVE EDITORIAL COVER ENGINE (Instant, Text-Free)
+
+    function extractKeywordsForPhoto(title, category) {
+      const stop = new Set(["the","and","for","with","from","that","this","into","over","about","after","before","under","what","when","where","which","who","why","how","are","was","were","has","have","had","will","would","could","should","not","but","its","our","your","their","his","her","one","two","new","more","most","than","just","been","being","says","said","year","years","time","day","make","makes","world","global"]);
+      const words = (title || "").match(/[A-Za-z]{4,}/g) || [];
+      const picked = [];
+      for (const w of words) {
+        const lw = w.toLowerCase();
+        if (!stop.has(lw) && !picked.includes(lw)) {
+          picked.push(lw);
+          if (picked.length >= 2) break;
+        }
+      }
+      if (picked.length === 0) {
+        const map = { "科技": "technology architecture", "经济": "financial district skyline", "商业": "modern city architecture", "社会": "editorial street photography" };
+        return map[category] || "modern architecture landscape";
+      }
+      return picked.join(" ");
+    }
+
+    function extractOriginalPressPhoto(candidate) {
+      if (!candidate) return "";
+      const urls = [];
+      if (candidate.enclosure) {
+        if (Array.isArray(candidate.enclosure.media)) {
+          // Prefer largest image in media array
+          const sorted = [...candidate.enclosure.media].sort((a, b) => (Number(b.width || 0) - Number(a.width || 0)));
+          sorted.forEach(m => { if (m && m.link) urls.push(m.link); });
+        }
+        if (candidate.enclosure.link) urls.push(candidate.enclosure.link);
+        if (candidate.enclosure.thumbnail) urls.push(candidate.enclosure.thumbnail);
+      }
+      if (candidate.thumbnail) urls.push(candidate.thumbnail);
+      const html = (candidate.content || "") + " " + (candidate.description || "");
+      const imgMatch = html.match(/<img[^>]+src=["'](https:\/\/[^"']+)["']/i);
+      if (imgMatch && imgMatch[1]) urls.push(imgMatch[1]);
+
+      for (const u of urls) {
+        if (typeof u === "string" && u.startsWith("https://") && !/width=140/.test(u) && !/pixel|tracker|logo|icon/i.test(u)) {
+          return u;
+        }
+      }
+      return "";
+    }
+
+    async function fetchTopicPhotoFromWikimedia(title, category, pickIndex = 0) {
+      const query = extractKeywordsForPhoto(title, category);
+      try {
+        const apiUrl = "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrnamespace=6&gsrsearch=" +
+          encodeURIComponent(query + " filetype:bitmap") +
+          "&gsrlimit=8&prop=imageinfo&iiprop=url|size&iiurlwidth=960&format=json&origin=*";
+        const res = await fetch(apiUrl);
+        if (!res.ok) return "";
+        const data = await res.json();
+        const pages = data && data.query && data.query.pages ? Object.values(data.query.pages) : [];
+        const valid = [];
+        for (const p of pages) {
+          const ii = p.imageinfo && p.imageinfo[0];
+          if (!ii) continue;
+          const u = ii.thumburl || ii.url || "";
+          const w = ii.width || 0, h = ii.height || 0;
+          // Prefer landscape / editorial photos (avoid tiny icons, PDFs, SVGs, vertical portraits)
+          if (u.startsWith("https://") && /\.(jpe?g|png|webp)/i.test(u) && w >= 600 && (h === 0 || w / h >= 1.1)) {
+            valid.push(u);
+          }
+        }
+        if (valid.length > 0) {
+          return valid[Math.abs(pickIndex) % valid.length];
+        }
+      } catch (e) {}
+      return "";
+    }
+
     // =========================================================================
     function hashStr(str) {
       let h = 2166136261 >>> 0;
@@ -3687,13 +3768,18 @@
         document.getElementById("bottom-quiz-btn")?.addEventListener("click", goQuiz);
 
         document.getElementById("read-vocab-btn")?.addEventListener("click", openVocabBookDrawer);
-        document.getElementById("regen-cover-btn")?.addEventListener("click", () => {
+        document.getElementById("regen-cover-btn")?.addEventListener("click", async () => {
           article.coverSeed = (article.coverSeed || 0) + 1;
-          const snippet = article.paragraphs.map(p => p.text).join(" ").slice(0, 320);
-          article.cover = generateArticleCoverDataUrl(article.title, article.category, snippet, article.coverSeed);
-          state.customCovers[article.id] = article.cover;
+          showToast("正在按本文主题匹配高清实拍封面...");
+          let nextUrl = await fetchTopicPhotoFromWikimedia(article.title, article.category, article.coverSeed);
+          if (!nextUrl) {
+            const snippet = article.paragraphs.map(p => p.text).join(" ").slice(0, 320);
+            nextUrl = generateArticleCoverDataUrl(article.title, article.category, snippet, article.coverSeed);
+          }
+          article.cover = nextUrl;
+          state.customCovers[article.id] = nextUrl;
           savePersisted();
-          showToast("已根据本文主题重新生成专属封面");
+          showToast("已更换本文主题实拍封面");
           render();
         });
         document.getElementById("open-syllabus-btn")?.addEventListener("click", openArticleSyllabusModal);
@@ -3978,7 +4064,22 @@
 
     // Initial render + automatic daily homologous journal sync
     render();
-    setTimeout(() => { syncDailyArticle(false); }, 300);
+    setTimeout(async () => {
+      // Upgrade any old monotonous canvas covers on previously synced articles to real topic photos
+      let upgraded = false;
+      for (let i = 0; i < state.autoArticles.length; i++) {
+        const a = state.autoArticles[i];
+        if (a && typeof a.cover === "string" && a.cover.startsWith("data:image/jpeg")) {
+          const realPhoto = await fetchTopicPhotoFromWikimedia(a.title, a.category, i);
+          if (realPhoto) {
+            a.cover = realPhoto;
+            upgraded = true;
+          }
+        }
+      }
+      if (upgraded) { savePersisted(); render(); }
+      syncDailyArticle(false);
+    }, 300);
     setInterval(() => {
       if (state.autoSyncEnabled && state.lastAutoSyncDate !== getLocalDateKey()) {
         syncDailyArticle(false);
