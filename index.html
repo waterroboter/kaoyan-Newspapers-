@@ -3681,6 +3681,47 @@
       }
     }
 
+
+    async function loadSameOriginDailyFeed() {
+      try {
+        const todayKey = getLocalDateKey();
+        const res = await fetch("./daily_articles.json?v=" + encodeURIComponent(todayKey));
+        if (!res.ok) return false;
+        const list = await res.json();
+        if (!Array.isArray(list) || list.length === 0) return false;
+        const existingIds = new Set(state.autoArticles.map(a => a.id));
+        const existingTitles = new Set(state.autoArticles.map(a => (a.title || "").toLowerCase()));
+        const fallbackCovers = INITIAL_ARTICLES.map(a => a.cover);
+        let added = 0;
+        // Preserve chronological order (newest first)
+        const toPrepend = [];
+        list.forEach((item, idx) => {
+          if (!item || !item.title) return;
+          if (existingIds.has(item.id) || existingTitles.has(item.title.toLowerCase())) return;
+          if (!item.cover || !item.cover.startsWith("https://")) {
+            item.cover = fallbackCovers[idx % fallbackCovers.length];
+          }
+          toPrepend.push(item);
+          added++;
+        });
+        if (toPrepend.length > 0) {
+          state.autoArticles = [...toPrepend, ...state.autoArticles].slice(0, 60);
+          state.lastAutoSyncDate = list[0].syncedDate || todayKey;
+          state.autoSyncStatusText = `已免翻墙同步最新英语一外刊（${state.lastAutoSyncDate}）`;
+          savePersisted();
+          render();
+          return true;
+        }
+        if (list[0] && list[0].syncedDate === todayKey) {
+          state.lastAutoSyncDate = todayKey;
+          state.autoSyncStatusText = `今日（${todayKey}）已同步最新英语一外刊`;
+          render();
+          return true;
+        }
+      } catch (e) {}
+      return false;
+    }
+
     // =========================================================================
     // 9. MASTER RENDER & EVENT BINDING
     // =========================================================================
@@ -4078,7 +4119,8 @@
         }
       }
       if (upgraded) { savePersisted(); render(); }
-      syncDailyArticle(false);
+      const loadedLocal = await loadSameOriginDailyFeed();
+      if (!loadedLocal) syncDailyArticle(false);
     }, 300);
     setInterval(() => {
       if (state.autoSyncEnabled && state.lastAutoSyncDate !== getLocalDateKey()) {
