@@ -1,5 +1,204 @@
 [
   {
+    "id": "daily-2026-12-14",
+    "day": "距28考研 369天",
+    "category": "科技",
+    "source": "Time 时代周刊 · 英语一",
+    "sourceUrl": "https://time.com/article/2026/12/13/the-false-promise-of-period-tracking-apps-for-women-athletes/",
+    "title": "The False Promise of Period Tracking Apps for Women Athletes",
+    "subtitle": "女性运动员经期跟踪应用程序的虚假承诺",
+    "cover": "https://static.time.com/v3/assets/bltea6093859af6183b/blt0114e0afe8fa5bfd/6b1c727e99cb53a9715fb4b0/period-tracking-apps-women-athletes.jpg?branch=production",
+    "wordCount": 410,
+    "readMin": 2,
+    "difficulty": 3,
+    "syllabusCount": 0,
+    "featured": true,
+    "isAutoSynced": true,
+    "syncedDate": "2026-12-14",
+    "paragraphs": [
+      {
+        "id": "p1",
+        "text": "Women’s sports have been historically underfunded, deprioritized, and otherwise pushed to the margins. Novel gadgets and training interventions that promise to help athletes optimize performance are often designed with men in mind. But is convincing women athletes to track their menstrual cycles with digital apps, as some sports scientists and athlete support staff are trying to do, really an intervention that will help level the playing field?",
+        "translation": "从历史上看，女子体育一直资金不足、不受重视，并被边缘化。那些承诺帮助运动员优化表现的新奇小工具和训练干预措施，往往是针对男性设计的。但是，正如一些运动科学家和运动员支持人员正在尝试的那样，说服女性运动员使用数字应用程序来跟踪她们的月经周期，这真的能帮助实现公平竞争吗？",
+        "phrases": [],
+        "longSentences": [
+          {
+            "snippet": "But is convincing women athletes to track their menstrual cycles with digital apps, as some sports scientists and athlete support staff are trying to do, really an intervention that will help level the playing field?",
+            "backbone": "英语一长难句拆解提示：先定位主句谓语动词，再剥离由 that 引导的从句与插入成分。",
+            "structure": [
+              {
+                "label": "英语一长难句自动识别（35词）",
+                "text": "But is convincing women athletes to track their menstrual cycles with digital apps, as some sports scientists and athlete support staff are trying to do, really an intervention that will help level the playing field?",
+                "desc": "检测到复合从句连接词「that」，结构贴近考研英语一阅读与翻译真题。"
+              }
+            ],
+            "grammarTip": "考研英语一高频长难句策略：先抓主干（主+谓+宾），再将 that 从句拆分顺译。",
+            "polishedTrans": "但是，正如一些体育科学家和运动员辅助人员正在努力做的那样，说服女运动员使用数字应用程序来跟踪她们的月经周期，这真的能帮助实现公平竞争吗？"
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "text": "Promoters of this technology suggest that women’s bodies are drastically different from men’s in their training, nutrition, and recovery needs. The mysterious morass of fluctuating hormones that is the menstrual cycle , the logic goes, introduces variability into the ways women’s minds and bodies work. They hope that tracking these cyclical shifts and adjusting behavior accordingly could lead to optimal performance and health for women athletes.",
+        "translation": "这项技术的推广者认为，在训练、营养和恢复需求方面，女性的身体与男性的身体有很大不同。根据这种逻辑，月经周期中激素波动的神秘漩涡给女性的身心运作方式带来了变数。他们希望通过跟踪这些周期性变化并相应地调整行为，使女性运动员的成绩和健康达到最佳状态。",
+        "phrases": [],
+        "longSentences": []
+      },
+      {
+        "id": "p3",
+        "text": "In our attempt to understand the popularity of these apps and related cycle-syncing practices , particularly on social media, we decided to experience them ourselves.",
+        "translation": "为了了解这些应用程序以及相关经期同步做法的流行程度，特别是在社交媒体上，我们决定亲自体验一下。",
+        "phrases": [],
+        "longSentences": []
+      },
+      {
+        "id": "p4",
+        "text": "In the journal Social Science and Medicine, we reveal that part of the problem stems from something that digital menstrual cycle tracking apps have in common with other commercial direct-to-consumer biomedical products, including genetic ancestry tests: overpromising and underdelivering.",
+        "translation": "我们在《社会科学与医学》期刊上指出，问题的一部分源于数字经期跟踪应用程序与其他面向消费者的商业生物医学产品（包括基因谱系检测）的共同之处：过度承诺，却未能兑现。",
+        "phrases": [],
+        "longSentences": [
+          {
+            "snippet": "In the journal Social Science and Medicine, we reveal that part of the problem stems from something that digital menstrual cycle tracking apps have in common with other commercial direct-to-consumer biomedical products, including genetic ancestry tests: overpromising and underdelivering.",
+            "backbone": "英语一长难句拆解提示：先定位主句谓语动词，再剥离由 that 引导的从句与插入成分。",
+            "structure": [
+              {
+                "label": "英语一长难句自动识别（41词）",
+                "text": "In the journal Social Science and Medicine, we reveal that part of the problem stems from something that digital menstrual cycle tracking apps have in common with other commercial direct-to-consumer biomedical products, including genetic ancestry tests: overpromising and underdelivering.",
+                "desc": "检测到复合从句连接词「that」，结构贴近考研英语一阅读与翻译真题。"
+              }
+            ],
+            "grammarTip": "考研英语一高频长难句策略：先抓主干（主+谓+宾），再将 that 从句拆分顺译。",
+            "polishedTrans": "我们在《社会科学与医学》期刊上揭示，该问题的部分原因在于，数字经期跟踪应用程序与其他面向消费者的商业生物医学产品（包括基因祖源检测）有着一个共同点：过度承诺，却未能兑现。"
+          }
+        ]
+      },
+      {
+        "id": "p5",
+        "text": "The algorithms that they use to produce their results—whether it’s the claim that you’ll be two days into your luteal phase next Thursday or that your heritage is 24% Scottish—are proprietary. Scientists with no financial stake in the product are often not allowed to review the methods , and consumers don’t get a peek at how their data are processed . Claims emerge, decked in authority, from a black box.",
+        "translation": "他们用来得出结果的算法——无论是声称您下周四将进入黄体期的第二天，还是声称您的血统中有24%是苏格兰血统——都是专有的。在产品中没有经济利益的科学家通常不被允许审查这些方法，消费者也无法了解他们的数据是如何被处理的。各种声称从一个黑匣子里冒出来，披着权威的外衣。",
+        "phrases": [],
+        "longSentences": [
+          {
+            "snippet": "The algorithms that they use to produce their results—whether it’s the claim that you’ll be two days into your luteal phase next Thursday or that your heritage is 24% Scottish—are proprietary.",
+            "backbone": "英语一长难句拆解提示：先定位主句谓语动词，再剥离由 that 引导的从句与插入成分。",
+            "structure": [
+              {
+                "label": "英语一长难句自动识别（34词）",
+                "text": "The algorithms that they use to produce their results—whether it’s the claim that you’ll be two days into your luteal phase next Thursday or that your heritage is 24% Scottish—are proprietary.",
+                "desc": "检测到复合从句连接词「that」，结构贴近考研英语一阅读与翻译真题。"
+              }
+            ],
+            "grammarTip": "考研英语一高频长难句策略：先抓主干（主+谓+宾），再将 that 从句拆分顺译。",
+            "polishedTrans": "他们用来得出结果的算法——无论是声称您下周四将进入黄体期的第二天，还是声称您的血统中有24%是苏格兰人——都是专有的。"
+          }
+        ]
+      },
+      {
+        "id": "p6",
+        "text": "That opacity gets at the heart of one of the assumptions: that digital menstrual cycle tracking gives you meaningful information about cycle phase.",
+        "translation": "这种不透明性触及到一个假设的核心：数字经期跟踪为您提供有关经期阶段的有意义的信息。",
+        "phrases": [],
+        "longSentences": []
+      },
+      {
+        "id": "p7",
+        "text": "It’s true that, if you accurately log the days when you’re bleeding, then it’s likely that you’ve identified the beginning of the follicular phase, the first part of the menstrual cycle. It’s not a guaranteed slam dunk, since people may have breakthrough bleeding, early pregnancy bleeding, or non-follicular bleeds for other reasons.",
+        "translation": "确实，如果您准确记录出血的日子，那么您很可能已经确定了卵泡期的开始，即月经周期的第一阶段。这并不是百分之百的确定，因为人们可能会出现突破性出血、早期妊娠出血或因其他原因导致的非卵泡期出血。",
+        "phrases": [],
+        "longSentences": [
+          {
+            "snippet": "It’s true that, if you accurately log the days when you’re bleeding, then it’s likely that you’ve identified the beginning of the follicular phase, the first part of the menstrual cycle.",
+            "backbone": "英语一长难句拆解提示：先定位主句谓语动词，再剥离由 that 引导的从句与插入成分。",
+            "structure": [
+              {
+                "label": "英语一长难句自动识别（35词）",
+                "text": "It’s true that, if you accurately log the days when you’re bleeding, then it’s likely that you’ve identified the beginning of the follicular phase, the first part of the menstrual cycle.",
+                "desc": "检测到复合从句连接词「that」，结构贴近考研英语一阅读与翻译真题。"
+              }
+            ],
+            "grammarTip": "考研英语一高频长难句策略：先抓主干（主+谓+宾），再将 that 从句拆分顺译。",
+            "polishedTrans": "确实，如果您准确记录出血的日子，那么您很可能已经确定了卵泡期的开始，即月经周期的第一阶段。"
+          }
+        ]
+      },
+      {
+        "id": "p8",
+        "text": "But after that, all bets are off. Purely digital apps don’t collect basal body temperature or an assessment of cervical mucus, and they certainly don’t measure the ovarian steroid hormones or pituitary protein hormones that are the gold standard for cycle phase assignment. When it comes to cycle phase , the apps are guessing.",
+        "translation": "但此后，一切都不可靠了。纯数字App不会收集基础体温或宫颈黏液评估数据，当然也不会测量卵巢类固醇激素或垂体蛋白激素，而这些激素是确定月经周期的黄金标准。说到月经周期阶段，这些App只能靠猜测。",
+        "phrases": [],
+        "longSentences": [
+          {
+            "snippet": "Purely digital apps don’t collect basal body temperature or an assessment of cervical mucus, and they certainly don’t measure the ovarian steroid hormones or pituitary protein hormones that are the gold standard for cycle phase assignment.",
+            "backbone": "英语一长难句拆解提示：先定位主句谓语动词，再剥离由 that 引导的从句与插入成分。",
+            "structure": [
+              {
+                "label": "英语一长难句自动识别（38词）",
+                "text": "Purely digital apps don’t collect basal body temperature or an assessment of cervical mucus, and they certainly don’t measure the ovarian steroid hormones or pituitary protein hormones that are the gold standard for cycle phase assignment.",
+                "desc": "检测到复合从句连接词「that」，结构贴近考研英语一阅读与翻译真题。"
+              }
+            ],
+            "grammarTip": "考研英语一高频长难句策略：先抓主干（主+谓+宾），再将 that 从句拆分顺译。",
+            "polishedTrans": "纯数字应用程序不会收集基础体温或宫颈黏液的评估数据，当然也不会测量卵巢类固醇激素或垂体蛋白激素，而这些激素是确定月经周期的黄金标准。"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "aq1",
+        "type": "英语一·主旨题",
+        "stem": "Based on the opening paragraph and headline, what is the central focus of this passage?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The False Promise of Period Tracking Apps for Women Athletes"
+          },
+          {
+            "key": "B",
+            "text": "A purely fictional narrative unrelated to contemporary debate."
+          },
+          {
+            "key": "C",
+            "text": "A step-by-step repair guide for consumer hardware."
+          },
+          {
+            "key": "D",
+            "text": "A dismissal of analytical journalism in modern society."
+          }
+        ],
+        "answer": "A",
+        "evidencePara": "p1",
+        "explanation": "定位首段（P1）与标题：文章开篇即聚焦「The False Promise of Period Tracking Apps for Women Athletes」（首句线索：Women’s sports have been historically underfunded, deprioritized, and otherwise pushed to ...），故选 A。"
+      },
+      {
+        "id": "aq2",
+        "type": "英语一·结构推理题",
+        "stem": "How does the concluding paragraph (P8) function within the author's overall argument?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It abandons the opening topic to introduce unrelated trivia."
+          },
+          {
+            "key": "B",
+            "text": "It synthesizes the discussion and offers a concluding perspective."
+          },
+          {
+            "key": "C",
+            "text": "It repeats the title word-for-word without elaboration."
+          },
+          {
+            "key": "D",
+            "text": "It lists bibliographic references without commentary."
+          }
+        ],
+        "answer": "B",
+        "evidencePara": "p8",
+        "explanation": "定位末段（P8）：末段收束全文核心观点（But after that, all bets are off....），符合考研英语一外刊经典行文结构。"
+      }
+    ]
+  },
+  {
     "id": "daily-2026-12-13",
     "day": "距28考研 370天",
     "category": "商业",
