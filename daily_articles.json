@@ -1,5 +1,169 @@
 [
   {
+    "id": "daily-2026-12-15",
+    "day": "距28考研 368天",
+    "category": "社会",
+    "source": "The Atlantic 大西洋月刊 · 英语一",
+    "sourceUrl": "https://www.theatlantic.com/politics/2026/12/ai-far-left-communists-oppose-data-centers/689757/?utm_source=feed",
+    "title": "The Pro-Chinese Communists Guiding the Data-Center Revolt",
+    "subtitle": "亲中共产主义者领导的数据中心革命",
+    "cover": "https://cdn.theatlantic.com/thumbor/AwqLSky0A8ND2weLr6xlUSWOpis=/media/img/mt/2026/12/2026_12_14_Novicoff_Communists_and_data_centers_final/original.jpg",
+    "wordCount": 613,
+    "readMin": 4,
+    "difficulty": 3,
+    "syllabusCount": 0,
+    "featured": true,
+    "isAutoSynced": true,
+    "syncedDate": "2026-12-15",
+    "paragraphs": [
+      {
+        "id": "p1",
+        "text": "Americans oppose data centers for all kinds of reasons. Some worry about utility bills going up. Others are concerned about water shortages, pollution, or living near an endless humming noise. And some believe that the United States is an evil empire owned by the rich, that the People’s Republic of China is a force for good and freedom in the world, and that data centers are bad because only communism can produce good things.",
+        "translation": "美国人出于各种原因反对数据中心。有些人担心水电费会增加。还有人担心缺水、污染，或者住在无休止的嗡嗡声附近。还有一些人认为，美国是一个由富人掌控的邪恶帝国，中华人民共和国是世界上善良和自由的力量，数据中心是坏的，因为只有共产主义才能创造出好的东西。",
+        "phrases": [],
+        "longSentences": [
+          {
+            "snippet": "And some believe that the United States is an evil empire owned by the rich, that the People’s Republic of China is a force for good and freedom in the world, and that data centers are bad because only communism can produce good things.",
+            "backbone": "英语一长难句拆解提示：先定位主句谓语动词，再剥离由 that 引导的从句与插入成分。",
+            "structure": [
+              {
+                "label": "英语一长难句自动识别（45词）",
+                "text": "And some believe that the United States is an evil empire owned by the rich, that the People’s Republic of China is a force for good and freedom in the world, and that data centers are bad because only communism can produce good things.",
+                "desc": "检测到复合从句连接词「that」，结构贴近考研英语一阅读与翻译真题。"
+              }
+            ],
+            "grammarTip": "考研英语一高频长难句策略：先抓主干（主+谓+宾），再将 that 从句拆分顺译。",
+            "polishedTrans": "还有一些人认为，美国是一个由富人掌控的邪恶帝国，中华人民共和国是世界上善良和自由的力量，数据中心是邪恶的，因为只有共产主义才能创造出美好的事物。"
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "text": "That last perspective, to be fair, doesn’t have a great number of adherents, at least in the U.S. But it accurately describes the position of the Party for Socialism and Liberation, a Marxist-Leninist organization with about 4,000 members that has played a role in dozens if not hundreds of movements opposing data centers across the country. The most high-profile example came when a financially struggling single Black mother named Taylor Frazier McCollum successfully campaigned to block a data center in Prince George’s County, just across the D.C. border in Maryland. Last month the story of this “unexpected activist” taking on big business and winning drew national media attention . But most of the coverage neglected to highlight that Frazier McCollum’s effort took off only once the PSL got involved, and that the PSL is actually a bona fide Communist organization operating seemingly on behalf of Beijing. The anti-data-center movement is a Communist plot sounds like something you might hear from an AI executive or read on Donald Trump’s Truth Social feed. But it turns out to be partly true.",
+        "translation": "公平地说，最后一种观点并没有太多的拥趸，至少在美国是这样。但它准确地描述了社会主义与解放党的立场。该党是一个马克思列宁主义组织，约有4000名成员，在全国范围内参与了数十个（如果不是数百个）反对数据中心的运动。最引人注目的例子是，一位名叫泰勒·弗雷泽·麦科勒姆（Taylor Frazier McCollum）的黑人单身母亲，尽管经济拮据，但仍成功地开展了运动。",
+        "phrases": [],
+        "longSentences": [
+          {
+            "snippet": "But it accurately describes the position of the Party for Socialism and Liberation, a Marxist-Leninist organization with about 4,000 members that has played a role in dozens if not hundreds of movements opposing data centers across the country.",
+            "backbone": "英语一长难句拆解提示：先定位主句谓语动词，再剥离由 that 引导的从句与插入成分。",
+            "structure": [
+              {
+                "label": "英语一长难句自动识别（38词）",
+                "text": "But it accurately describes the position of the Party for Socialism and Liberation, a Marxist-Leninist organization with about 4,000 members that has played a role in dozens if not hundreds of movements opposing data centers across the country.",
+                "desc": "检测到复合从句连接词「that」，结构贴近考研英语一阅读与翻译真题。"
+              }
+            ],
+            "grammarTip": "考研英语一高频长难句策略：先抓主干（主+谓+宾），再将 that 从句拆分顺译。",
+            "polishedTrans": "但它准确地描述了社会主义与解放党的立场。该党是一个马克思列宁主义组织，拥有约4000名党员，在全国范围内参与了数十个（如果不是数百个）反对数据中心的运动。"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "text": "The PSL was established in 2004, when, for inscrutable reasons, it split off from the Workers World Party. It has since become the larger of the two forces in American far-left politics. Its adherents are known by scholars as “campists,” meaning “they see the world split into two camps,” Maurice Isserman, a historian of American leftism and a founding member of the Democratic Socialists of America, told me. (He left the DSA in 2023 after several chapters endorsed Hamas’s October 7 invasion of southern Israel.) “There’s the imperialist camp, of which the United States is the central bad guy,” he said. “And then there’s the anti-imperialist camp.” The latter category, somewhat confusingly, includes Russia, China, and Iran. The PSL maintains that the Tiananmen Square massacre didn’t happen and that the Chinese Communist Party’s “historic achievements” are a “testament to the possibility of the revolutionary transformation of the world.” Another article of faith is that North Korea is misunderstood. “North Korea’s leaders,” the editorial staff of Liberation , the party’s official publication, once wrote , “are portrayed as unstable, mad and irrational, a danger to United States national security. The demonization turns reality on its head.”",
+        "translation": "PSL成立于2004年，当时出于某种难以捉摸的原因，它从工人世界党（Workers World Party）中分裂出来。此后，它已成为美国极左翼政治中规模较大的一个派别。美国左翼历史学家、美国民主社会主义者组织创始成员莫里斯·伊瑟曼（Maurice Isserman）告诉我，该党的支持者被学者称为“阵营主义者”，意思是“他们认为世界分为两个阵营”。（2023年，在DSA的几个分部支持哈马斯10月行动后，他退出了DSA。）",
+        "phrases": [],
+        "longSentences": [
+          {
+            "snippet": "The PSL maintains that the Tiananmen Square massacre didn’t happen and that the Chinese Communist Party’s “historic achievements” are a “testament to the possibility of the revolutionary transformation of the world.",
+            "backbone": "英语一长难句拆解提示：先定位主句谓语动词，再剥离由 that 引导的从句与插入成分。",
+            "structure": [
+              {
+                "label": "英语一长难句自动识别（33词）",
+                "text": "The PSL maintains that the Tiananmen Square massacre didn’t happen and that the Chinese Communist Party’s “historic achievements” are a “testament to the possibility of the revolutionary transformation of the world.",
+                "desc": "检测到复合从句连接词「that」，结构贴近考研英语一阅读与翻译真题。"
+              }
+            ],
+            "grammarTip": "考研英语一高频长难句策略：先抓主干（主+谓+宾），再将 that 从句拆分顺译。",
+            "polishedTrans": "PSL坚持认为天安门广场屠杀事件并未发生，中国共产党的“历史成就”是“世界革命性变革可能性的明证”。"
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "text": "[ Andy Masley: The data-center debate is divorced from the facts ]",
+        "translation": "[Andy Masley：数据中心争论脱离了事实]",
+        "phrases": [],
+        "longSentences": []
+      },
+      {
+        "id": "p5",
+        "text": "The PSL’s goals extend well beyond redistribution of wealth through democratic means. It wants revolution that replaces the American system of government with a Leninist one, in which freedom of speech is abridged to “prevent the re-establishment of the capitalist system.” This ideological rigidity is obviously off-putting to many people, but some find it liberating. There is no need to discuss health-care policy or criminal-justice reform. The Proletariat will figure that out once they’re in charge. For now, the PSL can focus on organizing: getting permits for protests, making signs, and calling press conferences, all activities at which its members excel. This savvy has helped the group play an outsize role in progressive movements, including the anti–Iraq War protests of the 2000s, the Stop Asian Hate rallies of 2021, and the data-center rebellion of 2026.",
+        "translation": "PSL的目标远远超出了通过民主手段进行财富再分配的范畴。它希望通过革命将美国的政府制度替换为列宁主义制度，在该制度下，言论自由受到限制，以“防止资本主义制度的重建”。这种僵化的意识形态显然会让许多人望而却步，但有些人却觉得它令人解脱。无需讨论医疗保健政策或刑事司法改革。无产阶级会想出办法。",
+        "phrases": [],
+        "longSentences": [
+          {
+            "snippet": "It wants revolution that replaces the American system of government with a Leninist one, in which freedom of speech is abridged to “prevent the re-establishment of the capitalist system.",
+            "backbone": "英语一长难句拆解提示：先定位主句谓语动词，再剥离由 that 引导的从句与插入成分。",
+            "structure": [
+              {
+                "label": "英语一长难句自动识别（30词）",
+                "text": "It wants revolution that replaces the American system of government with a Leninist one, in which freedom of speech is abridged to “prevent the re-establishment of the capitalist system.",
+                "desc": "检测到复合从句连接词「that」，结构贴近考研英语一阅读与翻译真题。"
+              }
+            ],
+            "grammarTip": "考研英语一高频长难句策略：先抓主干（主+谓+宾），再将 that 从句拆分顺译。",
+            "polishedTrans": "它希望通过革命将美国的政府制度替换为列宁主义制度，在这种制度下，言论自由被削弱，以“防止资本主义制度的重建”。"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "aq1",
+        "type": "英语一·主旨题",
+        "stem": "Based on the opening paragraph and headline, what is the central focus of this passage?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The Pro-Chinese Communists Guiding the Data-Center Revolt"
+          },
+          {
+            "key": "B",
+            "text": "A purely fictional narrative unrelated to contemporary debate."
+          },
+          {
+            "key": "C",
+            "text": "A step-by-step repair guide for consumer hardware."
+          },
+          {
+            "key": "D",
+            "text": "A dismissal of analytical journalism in modern society."
+          }
+        ],
+        "answer": "A",
+        "evidencePara": "p1",
+        "explanation": "定位首段（P1）与标题：文章开篇即聚焦「The Pro-Chinese Communists Guiding the Data-Center Revolt」（首句线索：Americans oppose data centers for all kinds of reasons....），故选 A。"
+      },
+      {
+        "id": "aq2",
+        "type": "英语一·结构推理题",
+        "stem": "How does the concluding paragraph (P5) function within the author's overall argument?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It abandons the opening topic to introduce unrelated trivia."
+          },
+          {
+            "key": "B",
+            "text": "It synthesizes the discussion and offers a concluding perspective."
+          },
+          {
+            "key": "C",
+            "text": "It repeats the title word-for-word without elaboration."
+          },
+          {
+            "key": "D",
+            "text": "It lists bibliographic references without commentary."
+          }
+        ],
+        "answer": "B",
+        "evidencePara": "p5",
+        "explanation": "定位末段（P5）：末段收束全文核心观点（The PSL’s goals extend well beyond redistribution of wealth through democratic means....），符合考研英语一外刊经典行文结构。"
+      }
+    ]
+  },
+  {
     "id": "daily-2026-12-14",
     "day": "距28考研 369天",
     "category": "科技",
