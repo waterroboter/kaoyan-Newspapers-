@@ -1,5 +1,162 @@
 [
   {
+    "id": "daily-2026-12-16",
+    "day": "距28考研 367天",
+    "category": "商业",
+    "source": "The Guardian 卫报·商业 · 英语一",
+    "sourceUrl": "https://www.theguardian.com/business/live/2026/dec/15/uk-unemployment-rises-real-wages-stagnate-stock-markets-motor-finance-scheme-latest-news-updates",
+    "title": "UK motor finance compensation scheme abandoned in ‘absolute shambles’ after watchdog’s data errors – business live",
+    "subtitle": "在监管机构出现数据错误后，英国汽车金融补偿计划“一团糟”而告吹——商业直播",
+    "cover": "",
+    "wordCount": 342,
+    "readMin": 2,
+    "difficulty": 3,
+    "syllabusCount": 0,
+    "featured": true,
+    "isAutoSynced": true,
+    "syncedDate": "2026-12-16",
+    "paragraphs": [
+      {
+        "id": "p1",
+        "text": "FCA is ‘naturally disappointed’ that a second error in its calculations mean it will not defend £9.1bn motor finance scheme against legal challenges",
+        "translation": "FCA对计算中出现的第二个错误感到“非常失望”，这意味着其91亿英镑的汽车融资计划将无法抵御法律质疑。",
+        "phrases": [],
+        "longSentences": []
+      },
+      {
+        "id": "p2",
+        "text": "The abandonment of the motor finance scheme by the FCA today is a “seismic” development, argues Harry Charalambous, credit risk principal at banking and credit advisory consultancy Broadstone :",
+        "translation": "Broadstone银行和信贷咨询公司的信贷风险主管Harry Charalambous认为，FCA今天放弃汽车金融计划是一项“具有颠覆性”的举措：",
+        "phrases": [],
+        "longSentences": []
+      },
+      {
+        "id": "p3",
+        "text": "“The FCA’s decision not to defend the legal challenges to its motor finance compensation scheme is a seismic development shift in the regulatory approach to resolving one of the biggest operational challenges facing lenders in a generation.",
+        "translation": "“FCA决定不就其汽车金融赔偿计划所面临的法律质疑进行抗辩，这是监管机构在解决一代人所面临的最大运营挑战之一的监管方式上的重大转变。",
+        "phrases": [],
+        "longSentences": []
+      },
+      {
+        "id": "p4",
+        "text": "“While moving away from an industry-wide scheme may avoid years of further litigation, it risks creating a more fragmented redress landscape with inconsistencies in how consumers are compensated by different lenders. Agreeing lender-specific redress programmes with the FCA should help mitigate this risk while reducing the likelihood of the Financial Ombudsman Service becoming overwhelmed by complaints.",
+        "translation": "“虽然放弃全行业计划可能避免多年的进一步诉讼，但这样做有可能会造成更加零散的赔偿格局，不同贷款人对消费者的赔偿方式存在不一致之处。与FCA商定针对具体贷款人的赔偿计划应有助于降低这种风险，同时降低金融监察员服务处被投诉淹没的可能性。",
+        "phrases": [],
+        "longSentences": [
+          {
+            "snippet": "“While moving away from an industry-wide scheme may avoid years of further litigation, it risks creating a more fragmented redress landscape with inconsistencies in how consumers are compensated by different lenders.",
+            "backbone": "英语一长难句拆解提示：先定位主句谓语动词，再剥离由 While 引导的从句与插入成分。",
+            "structure": [
+              {
+                "label": "英语一长难句自动识别（32词）",
+                "text": "“While moving away from an industry-wide scheme may avoid years of further litigation, it risks creating a more fragmented redress landscape with inconsistencies in how consumers are compensated by different lenders.",
+                "desc": "检测到复合从句连接词「While」，结构贴近考研英语一阅读与翻译真题。"
+              }
+            ],
+            "grammarTip": "考研英语一高频长难句策略：先抓主干（主+谓+宾），再将 While 从句拆分顺译。",
+            "polishedTrans": "“虽然放弃全行业计划可能避免多年的进一步诉讼，但它有可能会造成赔偿格局更加分散，不同贷款人对消费者的赔偿方式不一致。"
+          }
+        ]
+      },
+      {
+        "id": "p5",
+        "text": "“VWFS welcomes the FCA’s acceptance that its motor finance redress schemes in their present form should be quashed. The FCA has now confirmed that it will abandon its defence of these schemes.",
+        "translation": "“VWFS欢迎FCA接受其汽车金融赔偿计划以当前形式应予撤销的意见。FCA现已确认，其将不再为这些计划辩护。",
+        "phrases": [],
+        "longSentences": []
+      },
+      {
+        "id": "p6",
+        "text": "VWFS has always supported fair redress for customers who were genuinely disadvantaged, but any redress must be lawful, fair and properly targeted. From the outset, VWFS has been clear that the FCA’s schemes failed to meet those standards and were unlawful. We had serious concerns about the legal analysis, the economic theory and the quality of the data used to develop the schemes. Those concerns have proved to be well founded.",
+        "translation": "VWFS一贯支持为真正处于不利地位的客户提供公平的赔偿，但任何赔偿都必须合法、公平且针对性明确。从一开始，VWFS就明确表示，FCA的计划未能达到这些标准，并且是非法的。我们对用于制定这些计划的法律分析、经济理论和数据质量存在严重关切。事实证明，这些担忧是有充分依据的。",
+        "phrases": [],
+        "longSentences": []
+      },
+      {
+        "id": "p7",
+        "text": "Expert economic evidence filed with the Upper Tribunal last week on behalf of VWFS also identified very significant flaws in the FCA’s methodology, and concluded that the schemes substantially overestimated actual harm suffered by consumers across the industry.",
+        "translation": "上周代表大众汽车金融服务向高等法庭提交的专家经济证据也指出了FCA方法论中存在的非常重大的缺陷，并得出结论认为，这些计划大大高估了整个行业消费者所遭受的实际损害。",
+        "phrases": [],
+        "longSentences": [
+          {
+            "snippet": "Expert economic evidence filed with the Upper Tribunal last week on behalf of VWFS also identified very significant flaws in the FCA’s methodology, and concluded that the schemes substantially overestimated actual harm suffered by consumers across the industry.",
+            "backbone": "英语一长难句拆解提示：先定位主句谓语动词，再剥离由 that 引导的从句与插入成分。",
+            "structure": [
+              {
+                "label": "英语一长难句自动识别（39词）",
+                "text": "Expert economic evidence filed with the Upper Tribunal last week on behalf of VWFS also identified very significant flaws in the FCA’s methodology, and concluded that the schemes substantially overestimated actual harm suffered by consumers across the industry.",
+                "desc": "检测到复合从句连接词「that」，结构贴近考研英语一阅读与翻译真题。"
+              }
+            ],
+            "grammarTip": "考研英语一高频长难句策略：先抓主干（主+谓+宾），再将 that 从句拆分顺译。",
+            "polishedTrans": "上周代表大众汽车金融服务公司向高等法庭提交的专家经济证据也指出了FCA方法论中存在的非常明显的缺陷，并得出结论认为，这些计划大大高估了整个行业消费者所遭受的实际损害。"
+          }
+        ]
+      },
+      {
+        "id": "p8",
+        "text": "Whilst we welcome the FCA’s decision not to defend these schemes, further detail is needed from the FCA on how it intends to proceed to bring much-needed certainty to the market and consumers. We remain keen to engage constructively with the FCA and will now carefully consider next steps.”",
+        "translation": "虽然我们欢迎FCA决定不为这些计划辩护，但我们需要FCA提供更多细节，说明其打算如何着手为市场和消费者带来亟需的确定性。我们仍然希望与FCA进行建设性合作，现在将认真考虑下一步行动。”",
+        "phrases": [],
+        "longSentences": []
+      }
+    ],
+    "questions": [
+      {
+        "id": "aq1",
+        "type": "英语一·主旨题",
+        "stem": "Based on the opening paragraph and headline, what is the central focus of this passage?",
+        "options": [
+          {
+            "key": "A",
+            "text": "UK motor finance compensation scheme abandoned in ‘absolute shambles’ after watchdog’s data errors – business live"
+          },
+          {
+            "key": "B",
+            "text": "A purely fictional narrative unrelated to contemporary debate."
+          },
+          {
+            "key": "C",
+            "text": "A step-by-step repair guide for consumer hardware."
+          },
+          {
+            "key": "D",
+            "text": "A dismissal of analytical journalism in modern society."
+          }
+        ],
+        "answer": "A",
+        "evidencePara": "p1",
+        "explanation": "定位首段（P1）与标题：文章开篇即聚焦「UK motor finance compensation scheme abandoned in ‘absolute shambles’ after watchdog’s data errors – business live」（首句线索：FCA is ‘naturally disappointed’ that a second error in its calculations mean it will not d...），故选 A。"
+      },
+      {
+        "id": "aq2",
+        "type": "英语一·结构推理题",
+        "stem": "How does the concluding paragraph (P8) function within the author's overall argument?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It abandons the opening topic to introduce unrelated trivia."
+          },
+          {
+            "key": "B",
+            "text": "It synthesizes the discussion and offers a concluding perspective."
+          },
+          {
+            "key": "C",
+            "text": "It repeats the title word-for-word without elaboration."
+          },
+          {
+            "key": "D",
+            "text": "It lists bibliographic references without commentary."
+          }
+        ],
+        "answer": "B",
+        "evidencePara": "p8",
+        "explanation": "定位末段（P8）：末段收束全文核心观点（Whilst we welcome the FCA’s decision not to defend these schemes, further detail is needed...），符合考研英语一外刊经典行文结构。"
+      }
+    ]
+  },
+  {
     "id": "daily-2026-12-15",
     "day": "距28考研 368天",
     "category": "社会",
