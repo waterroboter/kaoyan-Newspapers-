@@ -1,5 +1,155 @@
 [
   {
+    "id": "daily-2026-12-17",
+    "day": "距28考研 366天",
+    "category": "经济",
+    "source": "The Guardian 卫报·商业 · 英语一",
+    "sourceUrl": "https://www.theguardian.com/business/live/2026/dec/16/uk-inflation-interest-rate-economy-energy-prices-business-live-news-latest-updates",
+    "title": "UK inflation holds at 3.6% as interest rate decision looms – business live",
+    "subtitle": "英国通胀率维持在3.6%，利率决定即将出炉——商业直播",
+    "cover": "",
+    "wordCount": 332,
+    "readMin": 2,
+    "difficulty": 3,
+    "syllabusCount": 0,
+    "featured": true,
+    "isAutoSynced": true,
+    "syncedDate": "2026-12-17",
+    "paragraphs": [
+      {
+        "id": "p1",
+        "text": "Kathleen Brooks , of the broker XTB , says markets are pricing in a 75% chance of a rate hike tomorrow.",
+        "translation": "经纪商XTB的Kathleen Brooks表示，市场正在对明天加息75%的概率进行定价。",
+        "phrases": [],
+        "longSentences": []
+      },
+      {
+        "id": "p2",
+        "text": "Digging into the details of the CPI report suggests that the BOE may not need to be so hasty when it comes to rate hikes in the future.",
+        "translation": "深入研究CPI报告的细节表明，英格兰银行今后在加息方面可能不必如此仓促。",
+        "phrases": [],
+        "longSentences": [
+          {
+            "snippet": "Digging into the details of the CPI report suggests that the BOE may not need to be so hasty when it comes to rate hikes in the future.",
+            "backbone": "英语一长难句拆解提示：先定位主句谓语动词，再剥离由 that 引导的从句与插入成分。",
+            "structure": [
+              {
+                "label": "英语一长难句自动识别（28词）",
+                "text": "Digging into the details of the CPI report suggests that the BOE may not need to be so hasty when it comes to rate hikes in the future.",
+                "desc": "检测到复合从句连接词「that」，结构贴近考研英语一阅读与翻译真题。"
+              }
+            ],
+            "grammarTip": "考研英语一高频长难句策略：先抓主干（主+谓+宾），再将 that 从句拆分顺译。",
+            "polishedTrans": "深入研究CPI报告的细节表明，英格兰银行今后在加息方面可能不必如此仓促。"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "text": "Headline CPI was 3.6% last month, unchanged from October, however, the monthly rate fell by 0.3%, as transport costs, notably fuel costs slumped. Core CPI, was also unchanged in November, rising at a 2.8% rate. Goods price inflation eased to 3.4%, while service prices were unchanged at 3.7%.",
+        "translation": "上个月的总体CPI为3.6%，与10月份持平，但月环比下降了0.3%，原因是交通成本（尤其是燃料成本）大幅下降。核心CPI在11月也保持不变，涨幅为2.8%。商品价格通胀率降至3.4%，而服务价格则保持在3.7%不变。",
+        "phrases": [],
+        "longSentences": []
+      },
+      {
+        "id": "p4",
+        "text": "Core prices look stable in the UK, and both headline and core inflation is below BOE forecasts. Evidence of pass-through from higher energy costs is pretty scant right now, which leads to the question, does the BOE need to hike interest rates on Thursday?",
+        "translation": "英国的核心价格看起来稳定，总体通胀和核心通胀均低于英格兰银行的预测。目前，能源成本上涨传导的证据相当少，这就引出了一个问题：英格兰银行是否需要在周四加息？",
+        "phrases": [],
+        "longSentences": [
+          {
+            "snippet": "Evidence of pass-through from higher energy costs is pretty scant right now, which leads to the question, does the BOE need to hike interest rates on Thursday?",
+            "backbone": "英语一长难句拆解提示：先定位主句谓语动词，再剥离由 which 引导的从句与插入成分。",
+            "structure": [
+              {
+                "label": "英语一长难句自动识别（28词）",
+                "text": "Evidence of pass-through from higher energy costs is pretty scant right now, which leads to the question, does the BOE need to hike interest rates on Thursday?",
+                "desc": "检测到复合从句连接词「which」，结构贴近考研英语一阅读与翻译真题。"
+              }
+            ],
+            "grammarTip": "考研英语一高频长难句策略：先抓主干（主+谓+宾），再将 which 从句拆分顺译。",
+            "polishedTrans": "目前，能源成本上涨转嫁的证据相当少，这引出了一个问题：英格兰银行是否需要在周四加息？"
+          }
+        ]
+      },
+      {
+        "id": "p5",
+        "text": "Expectations are for a hike tomorrow, however, it could be a dovish hike, with even the most hawkish members adopting a cautious stance. Traders are pulling back their bets on rate hikes for 2027. Earlier this week, 3 hikes were expected, that has now fallen to 2. If the BOE does embark on an ‘insurance’ rate hike tomorrow, then it could reduce the need for more rate hikes next year, as tight financial conditions in the UK are already starting to bite, most notably in the housebuilding sector, and growth flat lined in October.",
+        "translation": "市场预计明天将加息，但这次加息可能是鸽派加息，即使是最鹰派的成员也会采取谨慎的立场。交易员正在撤回对2027年加息的押注。本周早些时候，预计将有3次加息，现在已降至2次。如果英格兰银行明天确实开始实施“保险性”加息，那么明年加息的必要性可能会降低，因为英国的紧缩金融状况已经开始显现影响，最明显的是在住房市场。",
+        "phrases": [],
+        "longSentences": []
+      },
+      {
+        "id": "p6",
+        "text": "Every line of the November release came in below consensus. The change in the headline consumer price index held at 3.6% YoY against Bloomberg consensus expectations of a rise to 3.7%, while the monthly rate fell three times as much as predicted.",
+        "translation": "11月发布的数据中，每一项指标均低于市场预期。总体消费物价指数同比涨幅维持在3.6%，低于彭博一致预期（升至3.7%），而月度涨幅降幅是预期的三倍。",
+        "phrases": [],
+        "longSentences": []
+      },
+      {
+        "id": "p7",
+        "text": "Meanwhile, core and services prices both undershot. I realise I am becoming a broken record, but this downside surprise is yet more evidence against the Bank of England ’s misguided tightening. The hawks on the Monetary Policy Committee are fighting the last inflation battle, i.e. 2022. We hope the Bank has the courage to surprise markets with a hold tomorrow, although that is not our base case.",
+        "translation": "与此同时，核心价格和服务价格均低于预期。我意识到自己快要像一张坏掉的唱片一样，但这一出乎意料的下行结果进一步证明了英格兰银行的紧缩政策是错误的。货币政策委员会的鹰派人士正在打一场最后的通胀之战，也就是2022年的通胀之战。我们希望英格兰银行有勇气在明天以维持利率不变来让市场感到意外，尽管这不是我们的基准情景。",
+        "phrases": [],
+        "longSentences": []
+      }
+    ],
+    "questions": [
+      {
+        "id": "aq1",
+        "type": "英语一·主旨题",
+        "stem": "Based on the opening paragraph and headline, what is the central focus of this passage?",
+        "options": [
+          {
+            "key": "A",
+            "text": "UK inflation holds at 3.6% as interest rate decision looms – business live"
+          },
+          {
+            "key": "B",
+            "text": "A purely fictional narrative unrelated to contemporary debate."
+          },
+          {
+            "key": "C",
+            "text": "A step-by-step repair guide for consumer hardware."
+          },
+          {
+            "key": "D",
+            "text": "A dismissal of analytical journalism in modern society."
+          }
+        ],
+        "answer": "A",
+        "evidencePara": "p1",
+        "explanation": "定位首段（P1）与标题：文章开篇即聚焦「UK inflation holds at 3.6% as interest rate decision looms – business live」（首句线索：Kathleen Brooks , of the broker XTB , says markets are pricing in a 75% chance of a rate h...），故选 A。"
+      },
+      {
+        "id": "aq2",
+        "type": "英语一·结构推理题",
+        "stem": "How does the concluding paragraph (P7) function within the author's overall argument?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It abandons the opening topic to introduce unrelated trivia."
+          },
+          {
+            "key": "B",
+            "text": "It synthesizes the discussion and offers a concluding perspective."
+          },
+          {
+            "key": "C",
+            "text": "It repeats the title word-for-word without elaboration."
+          },
+          {
+            "key": "D",
+            "text": "It lists bibliographic references without commentary."
+          }
+        ],
+        "answer": "B",
+        "evidencePara": "p7",
+        "explanation": "定位末段（P7）：末段收束全文核心观点（Meanwhile, core and services prices both undershot....），符合考研英语一外刊经典行文结构。"
+      }
+    ]
+  },
+  {
     "id": "daily-2026-12-16",
     "day": "距28考研 367天",
     "category": "商业",
