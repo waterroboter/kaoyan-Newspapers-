@@ -1,5 +1,92 @@
 [
   {
+    "id": "daily-2026-12-18",
+    "day": "距28考研 365天",
+    "category": "经济",
+    "source": "SCMP 南华早报 · 中国观察",
+    "sourceUrl": "https://www.scmp.com/opinion/china-opinion/article/3378197/xi-and-trump-offer-contrasting-visions-prosperity-g20",
+    "title": "Xi and Trump offer contrasting visions of prosperity at G20",
+    "subtitle": "习近平和特朗普在G20峰会上提出了截然不同的繁荣愿景",
+    "cover": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/17/454fc215-a9d1-418d-a1ab-432b5a05fe72_73f7b72d.jpg?itok=FVlhExZu&v=1797485618",
+    "wordCount": 89,
+    "readMin": 2,
+    "difficulty": 3,
+    "syllabusCount": 0,
+    "featured": true,
+    "isAutoSynced": true,
+    "syncedDate": "2026-12-18",
+    "paragraphs": [
+      {
+        "id": "p1",
+        "text": "When US President Donald Trump took his seat at the opening of the Group of 20 summit in Miami on Monday, he was flanked by Chinese President Xi Jinping and Turkish President Recep Tayyip Erdogan. It was a rare exception to G20 protocol: the host usually sits between the leaders of the previous and next host countries. In Beijing, Washington, Shenzhen and now Miami, Trump and Xi have met four times in less than seven months.",
+        "translation": "周一，当美国总统唐纳德·特朗普在迈阿密举行的二十国集团峰会开幕式上就座时，中国国家主席习近平和土耳其总统雷杰普·塔伊普·埃尔多安分列其左右。这在G20峰会的礼宾安排中实属罕见：通常情况下，东道国领导人坐在上届和下届东道国领导人之间。在不到七个月的时间里，特朗普和习近平在北京、华盛顿、深圳，以及现在的迈阿密四次会晤。",
+        "phrases": [],
+        "longSentences": []
+      },
+      {
+        "id": "p2",
+        "text": "Previous Chinese and US leaders met at most three times in a year, such...",
+        "translation": "以往，中美国领导人最多一年会晤三次，例如……",
+        "phrases": [],
+        "longSentences": []
+      }
+    ],
+    "questions": [
+      {
+        "id": "aq1",
+        "type": "英语一·主旨题",
+        "stem": "Based on the opening paragraph and headline, what is the central focus of this passage?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Xi and Trump offer contrasting visions of prosperity at G20"
+          },
+          {
+            "key": "B",
+            "text": "A purely fictional narrative unrelated to contemporary debate."
+          },
+          {
+            "key": "C",
+            "text": "A step-by-step repair guide for consumer hardware."
+          },
+          {
+            "key": "D",
+            "text": "A dismissal of analytical journalism in modern society."
+          }
+        ],
+        "answer": "A",
+        "evidencePara": "p1",
+        "explanation": "定位首段（P1）与标题：文章开篇即聚焦「Xi and Trump offer contrasting visions of prosperity at G20」（首句线索：When US President Donald Trump took his seat at the opening of the Group of 20 summit in M...），故选 A。"
+      },
+      {
+        "id": "aq2",
+        "type": "英语一·结构推理题",
+        "stem": "How does the concluding paragraph (P2) function within the author's overall argument?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It abandons the opening topic to introduce unrelated trivia."
+          },
+          {
+            "key": "B",
+            "text": "It synthesizes the discussion and offers a concluding perspective."
+          },
+          {
+            "key": "C",
+            "text": "It repeats the title word-for-word without elaboration."
+          },
+          {
+            "key": "D",
+            "text": "It lists bibliographic references without commentary."
+          }
+        ],
+        "answer": "B",
+        "evidencePara": "p2",
+        "explanation": "定位末段（P2）：末段收束全文核心观点（Previous Chinese and US leaders met at most three times in a year, such......），符合考研英语一外刊经典行文结构。"
+      }
+    ]
+  },
+  {
     "id": "daily-2026-12-17",
     "day": "距28考研 366天",
     "category": "经济",
