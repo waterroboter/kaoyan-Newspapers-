@@ -1,5 +1,113 @@
 [
   {
+    "id": "daily-2026-12-19",
+    "day": "距28考研 364天",
+    "category": "社会",
+    "source": "The Guardian 卫报·评论 · 英语一",
+    "sourceUrl": "https://www.theguardian.com/commentisfree/2026/dec/18/adverts-raising-awareness-motor-neurone-disease-brutal-reality",
+    "title": "The new TV ads about motor neurone disease are brutal. They need to be: take it from me, that’s the reality | Nick Varley",
+    "subtitle": "28考研英语一同源外刊精读",
+    "cover": "",
+    "wordCount": 178,
+    "readMin": 2,
+    "difficulty": 3,
+    "syllabusCount": 0,
+    "featured": true,
+    "isAutoSynced": true,
+    "syncedDate": "2026-12-19",
+    "paragraphs": [
+      {
+        "id": "p1",
+        "text": "Celeb-driven coverage of MND undoubtedly helps, but it never shows the grim reality. These ads simply tell an important truth",
+        "translation": "",
+        "phrases": [],
+        "longSentences": []
+      },
+      {
+        "id": "p2",
+        "text": "The past few weeks have been brutal. Absolutely brutal. In mid-September, I was walking. Not very well or very far. And never without the help of a walker. But I was, gingerly, self-propelling. Now, I can’t manage one step after another. My best is a very tentative sideways shuffle from my wheelchair to my medical reclining chair or hospital bed. Because it turns out that the difference between some sort of normal mobility and being officially NHS housebound is your thighs losing the power to get you upright on their own.",
+        "translation": "",
+        "phrases": [],
+        "longSentences": [
+          {
+            "snippet": "Because it turns out that the difference between some sort of normal mobility and being officially NHS housebound is your thighs losing the power to get you upright on their own.",
+            "backbone": "英语一长难句拆解提示：先定位主句谓语动词，再剥离由 Because 引导的从句与插入成分。",
+            "structure": [
+              {
+                "label": "英语一长难句自动识别（31词）",
+                "text": "Because it turns out that the difference between some sort of normal mobility and being officially NHS housebound is your thighs losing the power to get you upright on their own.",
+                "desc": "检测到复合从句连接词「Because」，结构贴近考研英语一阅读与翻译真题。"
+              }
+            ],
+            "grammarTip": "考研英语一高频长难句策略：先抓主干（主+谓+宾），再将 Because 从句拆分顺译。",
+            "polishedTrans": "（可查看本段完整中文译文）"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "text": "The irony is that I was always quite proud of my thighs. A lifetime of sport, mostly football and cycling, meant they were in pretty good shape. Big and toned. Powerful enough for decent goal kicks and tough high climbs. Now, they are shrivelled. Half the size. What muscle is left struggles even to straighten my legs. My toes barely move at all.",
+        "translation": "",
+        "phrases": [],
+        "longSentences": []
+      }
+    ],
+    "questions": [
+      {
+        "id": "aq1",
+        "type": "英语一·主旨题",
+        "stem": "Based on the opening paragraph and headline, what is the central focus of this passage?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The new TV ads about motor neurone disease are brutal. They need to be: take it from me, that’s the reality | Nick Varley"
+          },
+          {
+            "key": "B",
+            "text": "A purely fictional narrative unrelated to contemporary debate."
+          },
+          {
+            "key": "C",
+            "text": "A step-by-step repair guide for consumer hardware."
+          },
+          {
+            "key": "D",
+            "text": "A dismissal of analytical journalism in modern society."
+          }
+        ],
+        "answer": "A",
+        "evidencePara": "p1",
+        "explanation": "定位首段（P1）与标题：文章开篇即聚焦「The new TV ads about motor neurone disease are brutal. They need to be: take it from me, that’s the reality | Nick Varley」（首句线索：Celeb-driven coverage of MND undoubtedly helps, but it never shows the grim reality....），故选 A。"
+      },
+      {
+        "id": "aq2",
+        "type": "英语一·结构推理题",
+        "stem": "How does the concluding paragraph (P3) function within the author's overall argument?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It abandons the opening topic to introduce unrelated trivia."
+          },
+          {
+            "key": "B",
+            "text": "It synthesizes the discussion and offers a concluding perspective."
+          },
+          {
+            "key": "C",
+            "text": "It repeats the title word-for-word without elaboration."
+          },
+          {
+            "key": "D",
+            "text": "It lists bibliographic references without commentary."
+          }
+        ],
+        "answer": "B",
+        "evidencePara": "p3",
+        "explanation": "定位末段（P3）：末段收束全文核心观点（The irony is that I was always quite proud of my thighs....），符合考研英语一外刊经典行文结构。"
+      }
+    ]
+  },
+  {
     "id": "daily-2026-12-18",
     "day": "距28考研 365天",
     "category": "经济",
