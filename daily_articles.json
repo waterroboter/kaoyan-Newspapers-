@@ -1,5 +1,120 @@
 [
   {
+    "id": "daily-2026-12-20",
+    "day": "距28考研 363天",
+    "category": "社会",
+    "source": "The Guardian 卫报·评论 · 英语一",
+    "sourceUrl": "https://www.theguardian.com/commentisfree/2026/dec/19/angry-bird-wounded-bear-trump-putin-world-war",
+    "title": "Angry bird and wounded bear: Trump and Putin may just be at their most dangerous | Gaby Hinsliff",
+    "subtitle": "愤怒的小鸟和受伤的熊：特朗普和普京可能正处于最危险的时刻 | Gaby Hinsliff",
+    "cover": "",
+    "wordCount": 265,
+    "readMin": 2,
+    "difficulty": 3,
+    "syllabusCount": 0,
+    "featured": true,
+    "isAutoSynced": true,
+    "syncedDate": "2026-12-20",
+    "paragraphs": [
+      {
+        "id": "p1",
+        "text": "Two thin-skinned autocrats, both increasingly unpredictable. It’s a recipe for a chaotic world where any misstep could mean global war",
+        "translation": "两位心胸狭隘的独裁者，都变得越来越难以捉摸。这注定会酿成一个混乱的世界，任何一步走错都可能引发全球战争。",
+        "phrases": [],
+        "longSentences": []
+      },
+      {
+        "id": "p2",
+        "text": "Not so much a lame duck as an angry bird. The British ambassador to Washington’s candid assessment of Donald Trump, revealed in a leaked cable home, is in some ways grimly amusing: a portrait of a man flapping and squawking as power drains away from him, still constitutionally incapable of hearing the message midterm voters tried to send him. Yet the consequences are far from funny.",
+        "translation": "与其说是跛脚鸭，不如说是愤怒的小鸟。英国驻华盛顿大使对唐纳德·特朗普的坦率评价在一份泄露回国的电报中被披露，在某些方面令人啼笑皆非：描绘了一个随着权力从手中流失而拍打翅膀、呱呱乱叫的男人，他仍然天生就听不进中期选举选民试图传达给他的信息。然而，其后果却远非有趣。",
+        "phrases": [],
+        "longSentences": []
+      },
+      {
+        "id": "p3",
+        "text": "The president’s inner circle seek to double down rather than back down, Christian Turner wrote home to London, and despite their military humiliation in Iran are still considering bombing it again, regardless of the pain that could bring for their allies. Faced with a brick wall across the road ahead, they may just hit the accelerator, not the brakes. And how will Trump react when the new Democrat-dominated Congress is sworn in this January, threatening plenty more humiliating defeats like this week’s overriding of his veto on releasing more Epstein files ? Like many outwardly bombastic men, his swagger seems to conceal an ego too fragile to cope with rejection. The son of a father who ruthlessly shamed his boys for any sign of weakness, at least according to family lore, doesn’t take losing well.",
+        "translation": "克里斯蒂安·特纳（Christian Turner）在给伦敦的信中写道，总统的核心圈子希望加倍下注而不是退缩。尽管他们在伊朗遭受了军事上的羞辱，但仍不顾可能给盟友带来的痛苦，考虑再次对伊朗进行轰炸。面对前方道路上的砖墙，他们可能会踩下油门，而不是刹车。当新一届由民主党主导的国会于今年1月宣誓就职时，特朗普将如何应对？这可能意味着他将面临更多屈辱。",
+        "phrases": [],
+        "longSentences": [
+          {
+            "snippet": "The president’s inner circle seek to double down rather than back down, Christian Turner wrote home to London, and despite their military humiliation in Iran are still considering bombing it again, regardless of the pain that could bring for their allies.",
+            "backbone": "英语一长难句拆解提示：先定位主句谓语动词，再剥离由 despite 引导的从句与插入成分。",
+            "structure": [
+              {
+                "label": "英语一长难句自动识别（42词）",
+                "text": "The president’s inner circle seek to double down rather than back down, Christian Turner wrote home to London, and despite their military humiliation in Iran are still considering bombing it again, regardless of the pain that could bring for their allies.",
+                "desc": "检测到复合从句连接词「despite」，结构贴近考研英语一阅读与翻译真题。"
+              }
+            ],
+            "grammarTip": "考研英语一高频长难句策略：先抓主干（主+谓+宾），再将 despite 从句拆分顺译。",
+            "polishedTrans": "克里斯蒂安·特纳（Christian Turner）给伦敦写信说，总统的核心圈子倾向于加码而不是退让，尽管他们在伊朗遭受了军事上的羞辱，但仍考虑再次轰炸该国，全然不顾这可能给他们的盟友带来的痛苦。"
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "text": "Do you have an opinion on the issues raised in this article? If you would like to submit a response of up to 300 words by email to be considered for publication in our letters section, please click here .",
+        "translation": "您对本文提出的问题有何看法？如果您想通过电子邮件提交一篇不超过300字的回复，供我们考虑在“读者来信”栏目中发表，请点击此处。",
+        "phrases": [],
+        "longSentences": []
+      }
+    ],
+    "questions": [
+      {
+        "id": "aq1",
+        "type": "英语一·主旨题",
+        "stem": "Based on the opening paragraph and headline, what is the central focus of this passage?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Angry bird and wounded bear: Trump and Putin may just be at their most dangerous | Gaby Hinsliff"
+          },
+          {
+            "key": "B",
+            "text": "A purely fictional narrative unrelated to contemporary debate."
+          },
+          {
+            "key": "C",
+            "text": "A step-by-step repair guide for consumer hardware."
+          },
+          {
+            "key": "D",
+            "text": "A dismissal of analytical journalism in modern society."
+          }
+        ],
+        "answer": "A",
+        "evidencePara": "p1",
+        "explanation": "定位首段（P1）与标题：文章开篇即聚焦「Angry bird and wounded bear: Trump and Putin may just be at their most dangerous | Gaby Hinsliff」（首句线索：Two thin-skinned autocrats, both increasingly unpredictable....），故选 A。"
+      },
+      {
+        "id": "aq2",
+        "type": "英语一·结构推理题",
+        "stem": "How does the concluding paragraph (P4) function within the author's overall argument?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It abandons the opening topic to introduce unrelated trivia."
+          },
+          {
+            "key": "B",
+            "text": "It synthesizes the discussion and offers a concluding perspective."
+          },
+          {
+            "key": "C",
+            "text": "It repeats the title word-for-word without elaboration."
+          },
+          {
+            "key": "D",
+            "text": "It lists bibliographic references without commentary."
+          }
+        ],
+        "answer": "B",
+        "evidencePara": "p4",
+        "explanation": "定位末段（P4）：末段收束全文核心观点（Do you have an opinion on the issues raised in this article?...），符合考研英语一外刊经典行文结构。"
+      }
+    ]
+  },
+  {
     "id": "daily-2026-12-19",
     "day": "距28考研 364天",
     "category": "社会",
