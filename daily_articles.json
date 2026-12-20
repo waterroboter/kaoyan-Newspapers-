@@ -1,5 +1,162 @@
 [
   {
+    "id": "daily-2026-12-21",
+    "day": "距28考研 362天",
+    "category": "商业",
+    "source": "Time 时代周刊 · 英语一",
+    "sourceUrl": "https://time.com/article/2026/12/20/we-are-starting-heart-disease-prevention-too-late/",
+    "title": "We’re Starting Heart Disease Prevention Too Late",
+    "subtitle": "我们开始预防心脏病为时已晚",
+    "cover": "https://static.time.com/v3/assets/bltea6093859af6183b/blt12aceb4f3ee381fd/6b257e4d5e5d8e8d54c78f12/GettyImages-2233434678.jpg?branch=production",
+    "wordCount": 383,
+    "readMin": 2,
+    "difficulty": 3,
+    "syllabusCount": 0,
+    "featured": true,
+    "isAutoSynced": true,
+    "syncedDate": "2026-12-21",
+    "paragraphs": [
+      {
+        "id": "p1",
+        "text": "Nearly 300 years ago, Benjamin Franklin wrote in the Pennsylvania Gazette that “ an ounce of prevention is worth a pound of cure.” He was writing not about preventing disease but about preventing fires. Franklin recognized that as important as it was to be able to put out fires, it was even more important to prevent them from starting in the first place.",
+        "translation": "近300年前，本杰明·富兰克林在《宾夕法尼亚公报》中写道：“一盎司的预防胜过一磅的治疗。” 他写的不是预防疾病，而是预防火灾。富兰克林认识到，虽然能够扑灭火灾很重要，但更重要的是从一开始就防止火灾发生。",
+        "phrases": [],
+        "longSentences": [
+          {
+            "snippet": "Franklin recognized that as important as it was to be able to put out fires, it was even more important to prevent them from starting in the first place.",
+            "backbone": "英语一长难句拆解提示：先定位主句谓语动词，再剥离由 that 引导的从句与插入成分。",
+            "structure": [
+              {
+                "label": "英语一长难句自动识别（29词）",
+                "text": "Franklin recognized that as important as it was to be able to put out fires, it was even more important to prevent them from starting in the first place.",
+                "desc": "检测到复合从句连接词「that」，结构贴近考研英语一阅读与翻译真题。"
+              }
+            ],
+            "grammarTip": "考研英语一高频长难句策略：先抓主干（主+谓+宾），再将 that 从句拆分顺译。",
+            "polishedTrans": "富兰克林认识到，虽然能够扑灭火灾很重要，但更重要的是从一开始就防止火灾发生。"
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "text": "Perhaps nowhere are these words more relevant than in health care today for the prevention of cardiovascular disease.",
+        "translation": "也许，在当今的医疗保健领域，这些话对于预防心血管疾病来说再贴切不过了。",
+        "phrases": [],
+        "longSentences": []
+      },
+      {
+        "id": "p3",
+        "text": "In 2024, the U.S. spent more than $5 trillion on health care. We spend more per person on health care than any other high-income country. Yet we rank 30th in life expectancy , and cardiovascular disease is the leading cause of death, according to the American Heart Association’s 2026 Heart Disease and Stroke Statistics report, which we published this year in Circulation .",
+        "translation": "2024年，美国在医疗保健方面的支出超过5万亿美元。我们的人均医疗保健支出高于任何其他高收入国家。然而，根据美国心脏协会今年在《循环》杂志上发表的2026年《心脏病和中风统计报告》，我们的预期寿命排名第30位，而心血管疾病是主要死因。",
+        "phrases": [],
+        "longSentences": [
+          {
+            "snippet": "Yet we rank 30th in life expectancy , and cardiovascular disease is the leading cause of death, according to the American Heart Association’s 2026 Heart Disease and Stroke Statistics report, which we published this year in Circulation .",
+            "backbone": "英语一长难句拆解提示：先定位主句谓语动词，再剥离由 which 引导的从句与插入成分。",
+            "structure": [
+              {
+                "label": "英语一长难句自动识别（36词）",
+                "text": "Yet we rank 30th in life expectancy , and cardiovascular disease is the leading cause of death, according to the American Heart Association’s 2026 Heart Disease and Stroke Statistics report, which we published this year in Circulation .",
+                "desc": "检测到复合从句连接词「which」，结构贴近考研英语一阅读与翻译真题。"
+              }
+            ],
+            "grammarTip": "考研英语一高频长难句策略：先抓主干（主+谓+宾），再将 which 从句拆分顺译。",
+            "polishedTrans": "然而，根据美国心脏协会2026年《心脏病和中风统计报告》（今年在《循环》杂志上发表），我们的预期寿命排名第30位，而心血管疾病是主要死因。"
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "text": "So why aren’t we doing better at preventing cardiovascular disease? It may be, in part, that we are waiting too long to start.",
+        "translation": "那么，为什么我们在预防心血管疾病方面做得不够好呢？部分原因可能是我们等到太晚才开始预防。",
+        "phrases": [],
+        "longSentences": []
+      },
+      {
+        "id": "p5",
+        "text": "This is the central message of the newly released 2026 Guideline on the Primary Prevention of Cardiovascular Disease from the American Heart Association and American College of Cardiology, developed in collaboration with seven other professional societies.",
+        "translation": "这是美国心脏协会和美国心脏病学会新发布的《2026年心血管疾病一级预防指南》的核心信息，该指南是与另外七个专业学会合作制定的。",
+        "phrases": [],
+        "longSentences": []
+      },
+      {
+        "id": "p6",
+        "text": "We have known for decades that heart disease begins long before symptoms develop or when we typically diagnose it. It was more than 70 years ago in 1953 when three researchers who performed autopsies on 300 American soldiers who had died during the Korean War made a surprising observation. More than three quarters of the soldiers—whose average age was just over 22 years old—already had disease in their arteries.",
+        "translation": "几十年来，我们一直都知道，心脏病的发病时间远早于症状出现或我们通常诊断出疾病的时候。70多年前的1953年，三位研究人员对300名在朝鲜战争中阵亡的美国士兵进行了尸检，并得出了一个令人惊讶的发现。超过四分之三的士兵（平均年龄刚过22岁）的动脉中已经存在病变。",
+        "phrases": [],
+        "longSentences": []
+      },
+      {
+        "id": "p7",
+        "text": "The evidence that heart health matters in early life has only grown since that time. In a study my colleagues and I published in 2020, we analyzed data from nearly 5,000 young adults followed for more than three decades. Those who had favorable cardiovascular health in their late teens and 20s had an 86% lower risk of developing premature heart disease than those who already had poor cardiovascular health.",
+        "translation": "自那时以来，证明心脏健康在早期生活中至关重要的证据越来越多。在我和同事于2020年发表的一项研究中，我们分析了近5000名年轻人的数据，这些人的随访时间超过30年。与那些心血管健康状况已经不佳的人相比，在十几岁末和二十几岁时心血管健康状况良好的人患上早发性心脏病的风险低86%。",
+        "phrases": [],
+        "longSentences": []
+      },
+      {
+        "id": "p8",
+        "text": "Yet many of us still think of heart disease as something that happens in older adults, and therefore a problem for another day. Consequently, much of our approach to cardiovascular health still focuses on treating cardiovascular disease once it develops. But if heart disease risk starts early, so too should prevention.",
+        "translation": "然而，我们中仍有许多人认为心脏病是老年人才会患上的疾病，因此这是一个以后才会遇到的问题。因此，我们对心血管健康的大部分做法仍然侧重于在心血管疾病发生后进行治疗。但如果心脏病风险来得早，那么预防也应尽早开始。",
+        "phrases": [],
+        "longSentences": []
+      }
+    ],
+    "questions": [
+      {
+        "id": "aq1",
+        "type": "英语一·主旨题",
+        "stem": "Based on the opening paragraph and headline, what is the central focus of this passage?",
+        "options": [
+          {
+            "key": "A",
+            "text": "We’re Starting Heart Disease Prevention Too Late"
+          },
+          {
+            "key": "B",
+            "text": "A purely fictional narrative unrelated to contemporary debate."
+          },
+          {
+            "key": "C",
+            "text": "A step-by-step repair guide for consumer hardware."
+          },
+          {
+            "key": "D",
+            "text": "A dismissal of analytical journalism in modern society."
+          }
+        ],
+        "answer": "A",
+        "evidencePara": "p1",
+        "explanation": "定位首段（P1）与标题：文章开篇即聚焦「We’re Starting Heart Disease Prevention Too Late」（首句线索：Nearly 300 years ago, Benjamin Franklin wrote in the Pennsylvania Gazette that “ an ounce ...），故选 A。"
+      },
+      {
+        "id": "aq2",
+        "type": "英语一·结构推理题",
+        "stem": "How does the concluding paragraph (P8) function within the author's overall argument?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It abandons the opening topic to introduce unrelated trivia."
+          },
+          {
+            "key": "B",
+            "text": "It synthesizes the discussion and offers a concluding perspective."
+          },
+          {
+            "key": "C",
+            "text": "It repeats the title word-for-word without elaboration."
+          },
+          {
+            "key": "D",
+            "text": "It lists bibliographic references without commentary."
+          }
+        ],
+        "answer": "B",
+        "evidencePara": "p8",
+        "explanation": "定位末段（P8）：末段收束全文核心观点（Yet many of us still think of heart disease as something that happens in older adults, and...），符合考研英语一外刊经典行文结构。"
+      }
+    ]
+  },
+  {
     "id": "daily-2026-12-20",
     "day": "距28考研 363天",
     "category": "社会",
