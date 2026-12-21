@@ -1,5 +1,190 @@
 [
   {
+    "id": "daily-2026-12-22",
+    "day": "距28考研 361天",
+    "category": "商业",
+    "source": "Time 时代周刊 · 英语一",
+    "sourceUrl": "https://time.com/article/2026/12/21/what-to-expect-from-trump-s-first-meeting-with-israel-s-new-prime-minister/",
+    "title": "What to Expect From Trump’s First Meeting With Israel’s New Prime Minister",
+    "subtitle": "对特朗普与以色列新总理首次会晤的预期",
+    "cover": "https://static.time.com/v3/assets/bltea6093859af6183b/bltc4e25028887916ca/6b29a1ea4701314becdea11a/GettyImages-2310091505.jpg?branch=production",
+    "wordCount": 424,
+    "readMin": 2,
+    "difficulty": 3,
+    "syllabusCount": 0,
+    "featured": true,
+    "isAutoSynced": true,
+    "syncedDate": "2026-12-22",
+    "paragraphs": [
+      {
+        "id": "p1",
+        "text": "President Donald Trump has invited Israeli Prime Minister Gadi Eisenkot to his Mar-a-Lago resort in Florida on Tuesday for what will likely be a consequential first meeting for the two world leaders, coming less than two weeks after Eisenkot took office on Dec. 10.",
+        "translation": "唐纳德·特朗普总统已邀请以色列总理加迪·艾森科特于周二前往其位于佛罗里达州的马阿拉戈庄园度假村，这很可能成为这两位世界领导人的首次重要会晤，而此次会晤距离艾森科特于12月10日就职不到两周。",
+        "phrases": [],
+        "longSentences": []
+      },
+      {
+        "id": "p2",
+        "text": "Eisenkot has said the visit will be “very short and focused” ahead of a formal trip to Washington that Trump has said will take place in 2027 . The Prime Minister has already said that he hopes to return in the coming weeks. Tuesday’s meeting could, however, offer an early indication of Eisenkot’s ability to restore bipartisan support for a post- Benjamin Netanyahu Israel.",
+        "translation": "艾森科特表示，在特朗普所说的将于2027年进行的正式访美之行之前，这次访问将“非常短暂且重点突出”。总理已经表示，他希望在未来几周内再次访美。然而，周二的会晤可能会提前表明艾森科特是否有能力为本雅明·内塔尼亚胡下台后的以色列重新赢得两党支持。",
+        "phrases": [],
+        "longSentences": [
+          {
+            "snippet": "Eisenkot has said the visit will be “very short and focused” ahead of a formal trip to Washington that Trump has said will take place in 2027 .",
+            "backbone": "英语一长难句拆解提示：先定位主句谓语动词，再剥离由 that 引导的从句与插入成分。",
+            "structure": [
+              {
+                "label": "英语一长难句自动识别（26词）",
+                "text": "Eisenkot has said the visit will be “very short and focused” ahead of a formal trip to Washington that Trump has said will take place in 2027 .",
+                "desc": "检测到复合从句连接词「that」，结构贴近考研英语一阅读与翻译真题。"
+              }
+            ],
+            "grammarTip": "考研英语一高频长难句策略：先抓主干（主+谓+宾），再将 that 从句拆分顺译。",
+            "polishedTrans": "艾森科特表示，在特朗普所说的将于2027年进行的正式访华之前，此行将“非常短暂且重点突出”。"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "text": "“The United States is Israel's most important partner, so any meeting a new Israeli leader is going to have with an American President is going to be a high-stakes affair,” Steven Cook, a senior fellow at the Council on Foreign Relations, tells TIME. “This one is particularly important because President Trump and Prime Minister Netanyahu were partners in a war in which there were many tactical achievements, but far fewer strategic victories.”",
+        "translation": "“美国是以色列最重要的合作伙伴，因此以色列新领导人与美国总统的任何会晤都将是一场事关重大的博弈。”外交关系委员会高级研究员史蒂文·库克（Steven Cook）对《时代》周刊表示。“这次会晤尤为重要，因为特朗普总统和内塔尼亚胡总理曾是一场战争中的合作伙伴，这场战争取得了许多战术性成果，但战略性胜利却寥寥无几。”",
+        "phrases": [],
+        "longSentences": [
+          {
+            "snippet": "“This one is particularly important because President Trump and Prime Minister Netanyahu were partners in a war in which there were many tactical achievements, but far fewer strategic victories.",
+            "backbone": "英语一长难句拆解提示：先定位主句谓语动词，再剥离由 because 引导的从句与插入成分。",
+            "structure": [
+              {
+                "label": "英语一长难句自动识别（29词）",
+                "text": "“This one is particularly important because President Trump and Prime Minister Netanyahu were partners in a war in which there were many tactical achievements, but far fewer strategic victories.",
+                "desc": "检测到复合从句连接词「because」，结构贴近考研英语一阅读与翻译真题。"
+              }
+            ],
+            "grammarTip": "考研英语一高频长难句策略：先抓主干（主+谓+宾），再将 because 从句拆分顺译。",
+            "polishedTrans": "“这一点尤为重要，因为特朗普总统和内塔尼亚胡总理曾是战争中的合作伙伴，这场战争取得了许多战术性胜利，但战略性胜利却寥寥无几。"
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "text": "The ongoing war in Iran, which was launched as a joint strike by the U.S. and Israel on Feb. 28 , has since escalated into a wider regional conflict and led to the disruption of global energy supplies. On March 16, Israel expanded its ground offensive in southern Lebanon as hostilities escalated with Iran-backed Hezbollah. More than 200 square miles remain occupied by Israeli forces in southern Lebanon as of December, despite Trump’s calls for Israel to withdraw.",
+        "translation": "伊朗的战争仍在持续。这场战争始于2月28日美国和以色列的联合打击，此后升级为更广泛的地区冲突，并导致全球能源供应中断。3月16日，随着与伊朗支持的真主党的敌对行动升级，以色列扩大了在黎巴嫩南部的地面攻势。截至12月，尽管特朗普呼吁以色列撤军，但以色列军队仍在黎巴嫩南部占领了超过200平方英里的土地。",
+        "phrases": [],
+        "longSentences": []
+      },
+      {
+        "id": "p5",
+        "text": "The Trump-Eisenkot meeting could usher in a new era for the two countries’ partnership, Cook says.",
+        "translation": "库克表示，特朗普与艾森科特会晤可能会为两国伙伴关系开启一个新时代。",
+        "phrases": [],
+        "longSentences": []
+      },
+      {
+        "id": "p6",
+        "text": "Unlike Netanyahu, Eisenkot has not closely aligned himself with the GOP, Cook says, adding: “Still, it is going to be a bit of a political dance for Eisenkot.”",
+        "translation": "库克表示，与内塔尼亚胡不同，艾森科特并未与共和党紧密结盟，他还补充说：“不过，艾森科特仍将面临一些政治博弈。”",
+        "phrases": [],
+        "longSentences": []
+      },
+      {
+        "id": "p7",
+        "text": "Eisenkot is faced with a delicate balancing act of establishing a “good working relationship” with Trump, he points out, while at the same time courting support from centrist Congressional Democrats who disagree with the current Administration’s methods of supporting Israel. On Friday, the Administration moved to send nearly $7 billion in weapons to Israel despite opposition from senior members of the party in Congress.",
+        "translation": "他指出，艾森科特面临着一项微妙的平衡任务，即与特朗普建立“良好的工作关系”，同时还要争取那些不同意本届政府支持以色列的方式的国会中间派民主党人的支持。周五，尽管该党在国会的高级成员表示反对，但政府仍决定向以色列提供近70亿美元的武器。",
+        "phrases": [],
+        "longSentences": [
+          {
+            "snippet": "Eisenkot is faced with a delicate balancing act of establishing a “good working relationship” with Trump, he points out, while at the same time courting support from centrist Congressional Democrats who disagree with the current Administration’s methods of supporting Israel.",
+            "backbone": "英语一长难句拆解提示：先定位主句谓语动词，再剥离由 while 引导的从句与插入成分。",
+            "structure": [
+              {
+                "label": "英语一长难句自动识别（41词）",
+                "text": "Eisenkot is faced with a delicate balancing act of establishing a “good working relationship” with Trump, he points out, while at the same time courting support from centrist Congressional Democrats who disagree with the current Administration’s methods of supporting Israel.",
+                "desc": "检测到复合从句连接词「while」，结构贴近考研英语一阅读与翻译真题。"
+              }
+            ],
+            "grammarTip": "考研英语一高频长难句策略：先抓主干（主+谓+宾），再将 while 从句拆分顺译。",
+            "polishedTrans": "他指出，艾森科特面临着一个微妙的平衡问题，即一方面要与特朗普建立“良好的工作关系”，另一方面又要争取持中间立场的国会民主党人的支持，而这些议员不同意现任政府支持以色列的方式。"
+          }
+        ]
+      },
+      {
+        "id": "p8",
+        "text": "Eisenkot’s ascension marks a historic political shift in Israel, resulting in mass protests from far-right supporters calling for Netanyahu’s return to office. Eisenkot has condemned the protests, which have involved blocking traffic on major thoroughfares, setting fires, yelling racist slogans, attacking Arab citizens, and clashing with police—leading to dozens of arrests.",
+        "translation": "艾森科特的上台标志着以色列的政治格局发生了历史性转变，引发了极右翼支持者的大规模抗议，他们要求内塔尼亚胡重返政坛。艾森科特谴责了这些抗议活动，抗议者封堵主要干道的交通、纵火、高喊种族主义口号、袭击阿拉伯裔公民并与警方发生冲突，导致数十人被捕。",
+        "phrases": [],
+        "longSentences": [
+          {
+            "snippet": "Eisenkot has condemned the protests, which have involved blocking traffic on major thoroughfares, setting fires, yelling racist slogans, attacking Arab citizens, and clashing with police—leading to dozens of arrests.",
+            "backbone": "英语一长难句拆解提示：先定位主句谓语动词，再剥离由 which 引导的从句与插入成分。",
+            "structure": [
+              {
+                "label": "英语一长难句自动识别（30词）",
+                "text": "Eisenkot has condemned the protests, which have involved blocking traffic on major thoroughfares, setting fires, yelling racist slogans, attacking Arab citizens, and clashing with police—leading to dozens of arrests.",
+                "desc": "检测到复合从句连接词「which」，结构贴近考研英语一阅读与翻译真题。"
+              }
+            ],
+            "grammarTip": "考研英语一高频长难句策略：先抓主干（主+谓+宾），再将 which 从句拆分顺译。",
+            "polishedTrans": "艾森科特谴责了这些抗议活动，抗议者封堵主要干道的交通、纵火、高喊种族主义口号、袭击阿拉伯裔公民并与警方发生冲突，导致数十人被捕。"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "aq1",
+        "type": "英语一·主旨题",
+        "stem": "Based on the opening paragraph and headline, what is the central focus of this passage?",
+        "options": [
+          {
+            "key": "A",
+            "text": "What to Expect From Trump’s First Meeting With Israel’s New Prime Minister"
+          },
+          {
+            "key": "B",
+            "text": "A purely fictional narrative unrelated to contemporary debate."
+          },
+          {
+            "key": "C",
+            "text": "A step-by-step repair guide for consumer hardware."
+          },
+          {
+            "key": "D",
+            "text": "A dismissal of analytical journalism in modern society."
+          }
+        ],
+        "answer": "A",
+        "evidencePara": "p1",
+        "explanation": "定位首段（P1）与标题：文章开篇即聚焦「What to Expect From Trump’s First Meeting With Israel’s New Prime Minister」（首句线索：President Donald Trump has invited Israeli Prime Minister Gadi Eisenkot to his Mar-a-Lago ...），故选 A。"
+      },
+      {
+        "id": "aq2",
+        "type": "英语一·结构推理题",
+        "stem": "How does the concluding paragraph (P8) function within the author's overall argument?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It abandons the opening topic to introduce unrelated trivia."
+          },
+          {
+            "key": "B",
+            "text": "It synthesizes the discussion and offers a concluding perspective."
+          },
+          {
+            "key": "C",
+            "text": "It repeats the title word-for-word without elaboration."
+          },
+          {
+            "key": "D",
+            "text": "It lists bibliographic references without commentary."
+          }
+        ],
+        "answer": "B",
+        "evidencePara": "p8",
+        "explanation": "定位末段（P8）：末段收束全文核心观点（Eisenkot’s ascension marks a historic political shift in Israel, resulting in mass protest...），符合考研英语一外刊经典行文结构。"
+      }
+    ]
+  },
+  {
     "id": "daily-2026-12-21",
     "day": "距28考研 362天",
     "category": "商业",
