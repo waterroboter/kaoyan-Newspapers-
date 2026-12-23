@@ -1,5 +1,169 @@
 [
   {
+    "id": "daily-2026-12-24",
+    "day": "距28考研 359天",
+    "category": "社会",
+    "source": "The Atlantic 大西洋月刊 · 英语一",
+    "sourceUrl": "https://www.theatlantic.com/politics/2026/12/florida-amendment-3-austerity-doge/689919/?utm_source=feed",
+    "title": "The State That DOGE’d Itself",
+    "subtitle": "“DOGE”自己的州",
+    "cover": "https://cdn.theatlantic.com/thumbor/WE4jFyZ-IfQeWZKeMVm2uALiy8U=/media/img/mt/2026/12/2026_12_19_FL_Amendment_3_Hana_Kiros/original.jpg",
+    "wordCount": 523,
+    "readMin": 3,
+    "difficulty": 3,
+    "syllabusCount": 0,
+    "featured": true,
+    "isAutoSynced": true,
+    "syncedDate": "2026-12-24",
+    "paragraphs": [
+      {
+        "id": "p1",
+        "text": "This fall, the city of DeLand, Florida, started asking residents to consider what government services they’d like to cancel. On an interactive dashboard, they could weigh options to close the city’s $5.2 million budget gap: Give up fire prevention (annual budget: $810,372) or the rec centers ($448,711)? Stop maintaining parks ($2,388,245) or streetlights ($432,131)?",
+        "translation": "今年秋天，佛罗里达州德兰市开始征求居民的意见，询问他们希望取消哪些政府服务。在一个交互式仪表板上，他们可以权衡各种方案，以弥补该市520万美元的预算缺口：是放弃消防（年度预算：810,372美元）还是放弃文娱中心（448,711美元）？停止维护公园（2,388,245美元）还是路灯（432,131美元）？",
+        "phrases": [],
+        "longSentences": []
+      },
+      {
+        "id": "p2",
+        "text": "DeLand is in the hole because during November’s midterm elections, Floridians pulled off the most drastic tax revolt that the United States has seen in a generation. Amendment 3, which was drafted by Governor Ron DeSantis’s office and approved by 62 percent of Florida voters, lowers the taxable value of every owner-occupied home in Florida by $150,000 starting next year, then by $250,000 in 2028; the ultimate goal is to eliminate almost all property tax. The ballot measure will eventually save the average homeowner roughly $2,000 a year. Huzzah! many of them, including my mom, said when it passed.",
+        "translation": "德兰德陷入困境，是因为在11月的中期选举中，佛罗里达州居民掀起了美国一代人以来最激烈的税收反抗运动。第3号修正案由罗恩·德桑蒂斯州长办公室起草，并获得62%的佛罗里达州选民批准。该修正案规定，从明年开始，佛罗里达州每套自住房屋的应税价值将下调15万美元，2028年再下调25万美元；其最终目标是取消几乎所有房地产税。该投票提案将",
+        "phrases": [],
+        "longSentences": [
+          {
+            "snippet": "DeLand is in the hole because during November’s midterm elections, Floridians pulled off the most drastic tax revolt that the United States has seen in a generation.",
+            "backbone": "英语一长难句拆解提示：先定位主句谓语动词，再剥离由 because 引导的从句与插入成分。",
+            "structure": [
+              {
+                "label": "英语一长难句自动识别（28词）",
+                "text": "DeLand is in the hole because during November’s midterm elections, Floridians pulled off the most drastic tax revolt that the United States has seen in a generation.",
+                "desc": "检测到复合从句连接词「because」，结构贴近考研英语一阅读与翻译真题。"
+              }
+            ],
+            "grammarTip": "考研英语一高频长难句策略：先抓主干（主+谓+宾），再将 because 从句拆分顺译。",
+            "polishedTrans": "迪兰之所以陷入困境，是因为在11月的中期选举中，佛罗里达州居民掀起了美国一代人以来最激烈的反税潮。"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "text": "But Floridians may have also voted to plunge local governments across the state into a budget crisis. Leaders from both parties told me that they expect the economic fallout for local governments to be far more extreme than that of the coronavirus pandemic or the Great Recession. By the end of 2028, the average Florida county will be set up to lose one in every six dollars it currently takes in as general revenue. Already, counties across Florida are going into austerity mode, cutting library hours, government jobs, and at least one free-college program, all as a prelude to more painful choices to come.",
+        "translation": "但佛罗里达州居民的投票也可能使该州各地的地方政府陷入预算危机。两党的领导人都告诉我，他们预计地方政府所受的经济冲击将远远超过新冠疫情或大萧条的影响。到2028年底，佛罗里达州各县平均将失去目前一般收入中每六美元中的一美元。佛罗里达州各县已经开始进入紧缩模式。",
+        "phrases": [],
+        "longSentences": [
+          {
+            "snippet": "Leaders from both parties told me that they expect the economic fallout for local governments to be far more extreme than that of the coronavirus pandemic or the Great Recession.",
+            "backbone": "英语一长难句拆解提示：先定位主句谓语动词，再剥离由 that 引导的从句与插入成分。",
+            "structure": [
+              {
+                "label": "英语一长难句自动识别（30词）",
+                "text": "Leaders from both parties told me that they expect the economic fallout for local governments to be far more extreme than that of the coronavirus pandemic or the Great Recession.",
+                "desc": "检测到复合从句连接词「that」，结构贴近考研英语一阅读与翻译真题。"
+              }
+            ],
+            "grammarTip": "考研英语一高频长难句策略：先抓主干（主+谓+宾），再将 that 从句拆分顺译。",
+            "polishedTrans": "两党的领导人都告诉我，他们预计地方政府受到的经济冲击将远远超过新冠疫情或大衰退所带来的冲击。"
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "text": "DeSantis has framed Amendment 3 as a corrective against local governments’ frivolous use of tax dollars, such as a life-size hologram of Jacksonville Mayor Donna Deegan that briefly greeted travelers at the city’s airport. And niceties have been among the first things to go from local budgets: Miami Gardens has canceled 16 city celebrations scheduled for next year. Fort Pierce will ring in the new year without its usual fireworks display.",
+        "translation": "德桑蒂斯将修正案3定位为一项纠正措施，旨在遏制地方政府对税款的轻率使用，例如杰克逊维尔市长唐娜·迪根的真人大小全息影像曾在该市机场短暂地向旅客致意。而一些细枝末节的事项则是地方政府预算中最先被砍掉的项目：迈阿密花园市已取消了原定于明年举行的16场市政庆祝活动。皮尔斯堡将不会像往常一样燃放烟花来迎接新年。",
+        "phrases": [],
+        "longSentences": [
+          {
+            "snippet": "DeSantis has framed Amendment 3 as a corrective against local governments’ frivolous use of tax dollars, such as a life-size hologram of Jacksonville Mayor Donna Deegan that briefly greeted travelers at the city’s airport.",
+            "backbone": "英语一长难句拆解提示：先定位主句谓语动词，再剥离由 that 引导的从句与插入成分。",
+            "structure": [
+              {
+                "label": "英语一长难句自动识别（35词）",
+                "text": "DeSantis has framed Amendment 3 as a corrective against local governments’ frivolous use of tax dollars, such as a life-size hologram of Jacksonville Mayor Donna Deegan that briefly greeted travelers at the city’s airport.",
+                "desc": "检测到复合从句连接词「that」，结构贴近考研英语一阅读与翻译真题。"
+              }
+            ],
+            "grammarTip": "考研英语一高频长难句策略：先抓主干（主+谓+宾），再将 that 从句拆分顺译。",
+            "polishedTrans": "德桑蒂斯将修正案3定位为对地方政府轻率使用税款的纠正措施，例如杰克逊维尔市长唐娜·迪根（Donna Deegan）的真人大小全息影像曾短暂地在市机场迎接旅客。"
+          }
+        ]
+      },
+      {
+        "id": "p5",
+        "text": "Whatever waste and abuse exist in local spending, “there’s also the reality that taxes pay for things,” George Kruse, a Republican commissioner in Manatee County, told me. Most of the revenue that local governments collect goes to either public safety or education. The local taxes that fund schools are exempt from Amendment 3, but a similar carve-out for emergency services was dropped from the final bill. For this reason, every professional police and fire organization in the state campaigned vigorously against the tax cut, arguing that it would increase emergency-response times. (DeSantis’s office did not respond to a request for comment.) Chad Abrams, the director of public safety in Leon County, told me that his department is war-gaming how it would function with nine fewer ambulances. In Martin County, 25 recent graduates of the firefighting academy who were slated to join the force last month are stuck in limbo as the county weighs whether it can afford them. Charlotte County, on the southwestern coast, has paused hiring 10 sheriff’s deputies. Bill Truex, a county commissioner, has said that the community urgently needs those deputies to keep up with a population boom that hasn’t relented since the pandemic.",
+        "translation": "马纳提县的共和党专员乔治·克鲁斯（George Kruse）告诉我：“无论地方支出中存在多少浪费和滥用，税收用于支付开支也是一个现实。” 地方政府征收的大部分收入用于公共安全或教育。用于资助学校的地方税款不受第3号修正案的约束，但最终法案中取消了对紧急服务部门的类似豁免。出于这个原因，佛罗里达州的每个专业警察和消防组织",
+        "phrases": [],
+        "longSentences": [
+          {
+            "snippet": "Whatever waste and abuse exist in local spending, “there’s also the reality that taxes pay for things,” George Kruse, a Republican commissioner in Manatee County, told me.",
+            "backbone": "英语一长难句拆解提示：先定位主句谓语动词，再剥离由 that 引导的从句与插入成分。",
+            "structure": [
+              {
+                "label": "英语一长难句自动识别（28词）",
+                "text": "Whatever waste and abuse exist in local spending, “there’s also the reality that taxes pay for things,” George Kruse, a Republican commissioner in Manatee County, told me.",
+                "desc": "检测到复合从句连接词「that」，结构贴近考研英语一阅读与翻译真题。"
+              }
+            ],
+            "grammarTip": "考研英语一高频长难句策略：先抓主干（主+谓+宾），再将 that 从句拆分顺译。",
+            "polishedTrans": "马纳蒂县的共和党专员乔治·克鲁斯（George Kruse）告诉我：“无论地方支出中存在多少浪费和滥用，税收确实用于支付各种开支。”"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "aq1",
+        "type": "英语一·主旨题",
+        "stem": "Based on the opening paragraph and headline, what is the central focus of this passage?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The State That DOGE’d Itself"
+          },
+          {
+            "key": "B",
+            "text": "A purely fictional narrative unrelated to contemporary debate."
+          },
+          {
+            "key": "C",
+            "text": "A step-by-step repair guide for consumer hardware."
+          },
+          {
+            "key": "D",
+            "text": "A dismissal of analytical journalism in modern society."
+          }
+        ],
+        "answer": "A",
+        "evidencePara": "p1",
+        "explanation": "定位首段（P1）与标题：文章开篇即聚焦「The State That DOGE’d Itself」（首句线索：This fall, the city of DeLand, Florida, started asking residents to consider what governme...），故选 A。"
+      },
+      {
+        "id": "aq2",
+        "type": "英语一·结构推理题",
+        "stem": "How does the concluding paragraph (P5) function within the author's overall argument?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It abandons the opening topic to introduce unrelated trivia."
+          },
+          {
+            "key": "B",
+            "text": "It synthesizes the discussion and offers a concluding perspective."
+          },
+          {
+            "key": "C",
+            "text": "It repeats the title word-for-word without elaboration."
+          },
+          {
+            "key": "D",
+            "text": "It lists bibliographic references without commentary."
+          }
+        ],
+        "answer": "B",
+        "evidencePara": "p5",
+        "explanation": "定位末段（P5）：末段收束全文核心观点（Whatever waste and abuse exist in local spending, “there’s also the reality that taxes pay...），符合考研英语一外刊经典行文结构。"
+      }
+    ]
+  },
+  {
     "id": "daily-2026-12-23",
     "day": "距28考研 360天",
     "category": "社会",
