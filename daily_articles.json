@@ -1,5 +1,148 @@
 [
   {
+    "id": "daily-2026-12-25",
+    "day": "距28考研 358天",
+    "category": "社会",
+    "source": "The Atlantic 大西洋月刊 · 英语一",
+    "sourceUrl": "https://www.theatlantic.com/ideas/2026/12/christmas-wars-james-talarico/689961/?utm_source=feed",
+    "title": "At Least We’re Not Fighting About Starbucks Cups Anymore",
+    "subtitle": "28考研英语一同源外刊精读",
+    "cover": "https://cdn.theatlantic.com/thumbor/xf-WPJLjZT6DmG37qwC7i0mEOwg=/media/img/mt/2026/12/2026_12_23_The_Christmas_Wars_Are_Back/original.jpg",
+    "wordCount": 522,
+    "readMin": 3,
+    "difficulty": 3,
+    "syllabusCount": 0,
+    "featured": true,
+    "isAutoSynced": true,
+    "syncedDate": "2026-12-25",
+    "paragraphs": [
+      {
+        "id": "p1",
+        "text": "James Talarico has reopened the Christmas wars. Earlier this month, the senator-elect preached a sermon comparing the birth of Jesus to the plight of immigrants in Donald Trump’s America. “Jesus was an immigrant; Mary and Joseph were refugees,” Talarico, a Presbyterian seminarian, told a congregation in Texas. “If the Holy Family came to America today, Joseph would be picked up by ICE on his way to work,” he continued. “Baby Jesus would be locked in a cell at the Dilley detention center.” Then he reached his central claim: “You can’t celebrate Christmas and persecute immigrants.”",
+        "translation": "",
+        "phrases": [],
+        "longSentences": []
+      },
+      {
+        "id": "p2",
+        "text": "Talarico’s comments ignited backlash from conservative Christians , who accused him of misconstruing the Nativity and twisting it to serve his political ends. At first glance, the debate might seem like standard culture-war fare—overheated and unenlightening. Indeed, both sides seem more interested in scoring political points than anything else, and neither is willing to see the flaws in their reasoning, or the merits in their opponent’s.",
+        "translation": "",
+        "phrases": [],
+        "longSentences": []
+      },
+      {
+        "id": "p3",
+        "text": "But compared with the Christmas wars of yore, this one represents a significant improvement. In previous Decembers, Americans bickered over controversies that were either inane, banal, or both. Today, Talarico and his opponents are debating questions of genuine substance that aren’t easily resolved—about what refugees are owed and, more fundamental, about the proper relationship between faith and politics. If the country has to fight about Christmas, this is a fight worth having.",
+        "translation": "",
+        "phrases": [],
+        "longSentences": [
+          {
+            "snippet": "Today, Talarico and his opponents are debating questions of genuine substance that aren’t easily resolved—about what refugees are owed and, more fundamental, about the proper relationship between faith and politics.",
+            "backbone": "英语一长难句拆解提示：先定位主句谓语动词，再剥离由 that 引导的从句与插入成分。",
+            "structure": [
+              {
+                "label": "英语一长难句自动识别（32词）",
+                "text": "Today, Talarico and his opponents are debating questions of genuine substance that aren’t easily resolved—about what refugees are owed and, more fundamental, about the proper relationship between faith and politics.",
+                "desc": "检测到复合从句连接词「that」，结构贴近考研英语一阅读与翻译真题。"
+              }
+            ],
+            "grammarTip": "考研英语一高频长难句策略：先抓主干（主+谓+宾），再将 that 从句拆分顺译。",
+            "polishedTrans": "（可查看本段完整中文译文）"
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "text": "Perhaps you’ll recall the battle of the Starbucks cups. In 2015, the company chose a plain red design for its annual “holiday cup,” forgoing the ornaments, holly, and reindeer of earlier iterations to create what Starbucks called “a culture of belonging, inclusion and diversity.” Outrage ensued. In one viral video, a man wearing a Jesus T-shirt and carrying a gun boasted about getting his barista to write Merry Christmas on his cup by insisting it was his name. Trump mused on the campaign trail about boycotting the company and promised that Americans could start saying “Merry Christmas” again if he were elected.",
+        "translation": "",
+        "phrases": [],
+        "longSentences": []
+      },
+      {
+        "id": "p5",
+        "text": "As some on the Christian right saw it, Starbucks was the latest in a long line of blasphemers: The towns that banned Christmas trees in public spaces. The college campuses that deemed the term Christmas break a microaggression . The elementary-school principal who outlawed candy canes. (She thought they were shaped like a J for Jesus and were meant to promote an insidious, color-coded evangelism: “The red is for the blood of Christ, and the white is a symbol of his resurrection,” she explained to her colleagues.)",
+        "translation": "",
+        "phrases": [],
+        "longSentences": [
+          {
+            "snippet": "As some on the Christian right saw it, Starbucks was the latest in a long line of blasphemers: The towns that banned Christmas trees in public spaces.",
+            "backbone": "英语一长难句拆解提示：先定位主句谓语动词，再剥离由 that 引导的从句与插入成分。",
+            "structure": [
+              {
+                "label": "英语一长难句自动识别（27词）",
+                "text": "As some on the Christian right saw it, Starbucks was the latest in a long line of blasphemers: The towns that banned Christmas trees in public spaces.",
+                "desc": "检测到复合从句连接词「that」，结构贴近考研英语一阅读与翻译真题。"
+              }
+            ],
+            "grammarTip": "考研英语一高频长难句策略：先抓主干（主+谓+宾），再将 that 从句拆分顺译。",
+            "polishedTrans": "（可查看本段完整中文译文）"
+          }
+        ]
+      },
+      {
+        "id": "p6",
+        "text": "These interventions were ridiculous, but so was the right’s response to them. To get a taste of the discourse at the time, consider the subtle title of the Fox News host John Gibson’s 2005 book, The War on Christmas: How the Liberal Plot to Ban the Sacred Christian Holiday Is Worse Than You Thought . Gibson was joined by an army of conservative commentators, including Bill O’Reilly and Tucker Carlson, who spent every December railing against a cabal of liberal secularists who wanted to take away Americans’ favorite holiday.",
+        "translation": "",
+        "phrases": [],
+        "longSentences": []
+      }
+    ],
+    "questions": [
+      {
+        "id": "aq1",
+        "type": "英语一·主旨题",
+        "stem": "Based on the opening paragraph and headline, what is the central focus of this passage?",
+        "options": [
+          {
+            "key": "A",
+            "text": "At Least We’re Not Fighting About Starbucks Cups Anymore"
+          },
+          {
+            "key": "B",
+            "text": "A purely fictional narrative unrelated to contemporary debate."
+          },
+          {
+            "key": "C",
+            "text": "A step-by-step repair guide for consumer hardware."
+          },
+          {
+            "key": "D",
+            "text": "A dismissal of analytical journalism in modern society."
+          }
+        ],
+        "answer": "A",
+        "evidencePara": "p1",
+        "explanation": "定位首段（P1）与标题：文章开篇即聚焦「At Least We’re Not Fighting About Starbucks Cups Anymore」（首句线索：James Talarico has reopened the Christmas wars....），故选 A。"
+      },
+      {
+        "id": "aq2",
+        "type": "英语一·结构推理题",
+        "stem": "How does the concluding paragraph (P6) function within the author's overall argument?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It abandons the opening topic to introduce unrelated trivia."
+          },
+          {
+            "key": "B",
+            "text": "It synthesizes the discussion and offers a concluding perspective."
+          },
+          {
+            "key": "C",
+            "text": "It repeats the title word-for-word without elaboration."
+          },
+          {
+            "key": "D",
+            "text": "It lists bibliographic references without commentary."
+          }
+        ],
+        "answer": "B",
+        "evidencePara": "p6",
+        "explanation": "定位末段（P6）：末段收束全文核心观点（These interventions were ridiculous, but so was the right’s response to them....），符合考研英语一外刊经典行文结构。"
+      }
+    ]
+  },
+  {
     "id": "daily-2026-12-24",
     "day": "距28考研 359天",
     "category": "社会",
